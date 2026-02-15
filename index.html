@@ -1,27 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>METACOGNATE — Learn to See the Strings</title>
-  <meta name="description" content="An interactive cognitive literacy tool. Recognize manipulation tactics used in marketing, media, rhetoric, and digital design. Build metacognitive habits that protect your thinking.">
+  <meta name="description"
+    content="An interactive cognitive literacy tool. Recognize manipulation tactics used in marketing, media, rhetoric, and digital design. Build metacognitive habits that protect your thinking.">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="METACOGNATE — Learn to See the Strings">
-  <meta property="og:description" content="You are exposed daily to psychological triggers designed to guide your behavior. This site trains you to see them.">
+  <meta property="og:description"
+    content="You are exposed daily to psychological triggers designed to guide your behavior. This site trains you to see them.">
   <meta property="og:image" content="assets/og-image.png">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="METACOGNATE — Learn to See the Strings">
-  <meta name="twitter:description" content="An interactive cognitive literacy tool. Train your mind to recognize exploitation patterns.">
+  <meta name="twitter:description"
+    content="An interactive cognitive literacy tool. Train your mind to recognize exploitation patterns.">
   <meta name="twitter:image" content="assets/og-image.png">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
 
   <!-- Styles -->
   <link rel="stylesheet" href="css/variables.css">
@@ -29,7 +35,25 @@
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/sections.css">
 </head>
+
 <body>
+
+  <!-- ==================== INTRO DISCLAIMER ==================== -->
+  <div class="intro-overlay active" id="intro-overlay" role="dialog" aria-modal="true" aria-labelledby="intro-title">
+    <div class="intro-panel">
+      <span class="intro-panel__label">// Before You Begin</span>
+      <h2 class="intro-panel__title" id="intro-title">About This Experience</h2>
+      <div class="intro-panel__body">
+        <p><strong>PROJECT: METACOGNATE</strong> is an interactive educational piece that uses a fictional "shadow war"
+          narrative as a storytelling device.</p>
+        <p>The concepts presented here are based on well-documented research in psychology, behavioral economics, and
+          logic.</p>
+        <p class="intro-panel__note">The narrative framing is creative edutainment — the cognitive biases and rhetorical
+          tactics are real.</p>
+      </div>
+      <button class="btn btn-primary intro-panel__enter" id="intro-enter">Understood — Enter</button>
+    </div>
+  </div>
 
   <!-- ==================== NAV ==================== -->
   <nav class="site-nav" id="site-nav" role="navigation" aria-label="Main navigation">
@@ -37,7 +61,8 @@
       <a href="#hero" class="site-nav__brand">METACOGNATE</a>
       <button class="nav-mobile-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
       <ul class="site-nav__links" id="nav-links">
-        <li><a href="#what-is-this" class="site-nav__link">Protocol</a></li>
+        <li><a href="#quiet-war" class="site-nav__link">The Quiet War</a></li>
+        <li><a href="#what-is-this" class="site-nav__link">Briefing</a></li>
         <li><a href="#archives" class="site-nav__link">Archives</a></li>
         <li><a href="#sim-exploit" class="site-nav__link">Training</a></li>
         <li><a href="#field-guide" class="site-nav__link">Field Guide</a></li>
@@ -62,8 +87,84 @@
         Most of them work because you don't see them.
       </p>
       <div class="hero__actions">
-        <a href="#what-is-this" class="btn btn-primary" id="cta-wakeup">Initiate Wake-Up Protocol</a>
+        <a href="#quiet-war" class="btn btn-primary" id="cta-wakeup">Initiate Wake-Up Protocol</a>
         <a href="#" class="btn btn-secondary" id="cta-autopilot">Remain on Autopilot</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== THE QUIET WAR ==================== -->
+  <section class="section quiet-war" id="quiet-war">
+    <div class="container fade-in">
+      <span class="section-label">Classified Context</span>
+      <h2 class="section-title">The Quiet War</h2>
+      <p class="quiet-war__intro">
+        It is not fought with guns. There are no borders, no uniforms, no treaties. The weapon is your own cognition —
+        turned against you before you're old enough to notice. Every nudge, every notification, every carefully
+        engineered scroll was designed by someone who understands your brain better than you do. They call it
+        optimization. We call it what it is: <strong>The Quiet War.</strong>
+      </p>
+
+      <div class="quiet-war__factions">
+        <!-- The Architects -->
+        <div class="faction-card faction-card--architects">
+          <div class="faction-card__header">
+            <span class="faction-card__icon" aria-hidden="true">🏛️</span>
+            <h3 class="faction-card__name">The Architects</h3>
+          </div>
+          <p class="faction-card__vibe">"Clean. Corporate. Controlled."</p>
+          <div class="faction-card__block">
+            <span class="faction-card__label">Philosophy</span>
+            <p>People are messy, irrational, and dangerous. A stable society requires that human behavior be predicted
+              and guided — quietly, invisibly, and without consent. Freedom is an illusion best maintained by those who
+              manage it.</p>
+          </div>
+          <div class="faction-card__block">
+            <span class="faction-card__label">Method: The Construct</span>
+            <p>An invisible architecture of nudges, algorithmic feeds, and psychological triggers layered across every
+              screen, storefront, and public square. The Construct guides populations toward "optimal" outcomes —
+              buying, voting, complying — without ever being detected.</p>
+          </div>
+          <div class="faction-card__block">
+            <span class="faction-card__label">Operational Signature</span>
+            <p>Minimalist interfaces. Frictionless design. Overly friendly corporate speak. Their most effective
+              operations feel helpful. You'll thank them for the cage.</p>
+          </div>
+        </div>
+
+        <!-- The Breakers -->
+        <div class="faction-card faction-card--breakers">
+          <div class="faction-card__header">
+            <span class="faction-card__icon" aria-hidden="true">⚡</span>
+            <h3 class="faction-card__name">The Breakers</h3>
+          </div>
+          <p class="faction-card__vibe">"Question everything. Trust your own mind."</p>
+          <div class="faction-card__block">
+            <span class="faction-card__label">Philosophy</span>
+            <p>The human mind must remain sovereign. A person who cannot see the strings pulling them is not free —
+              regardless of how comfortable the performance feels. Awareness is the first act of resistance.</p>
+          </div>
+          <div class="faction-card__block">
+            <span class="faction-card__label">Method: Inoculation</span>
+            <p>Inject "viral logic" — Metacognition — directly into the population. Expose Architect scripts in
+              controlled environments so people recognize them in the wild. You can't unsee the mechanism once you've
+              been shown the source code.</p>
+          </div>
+          <div class="faction-card__block">
+            <span class="faction-card__label">Operational Signature</span>
+            <p>Glitch art. Terminal green. Encrypted transmissions. They don't recruit — they reveal. If you're reading
+              this, you've already been flagged as a potential Metacognate.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="quiet-war__stakes">
+        <span class="quiet-war__stakes-label">// INTERCEPTED TRANSMISSION — CLEARANCE: OPEN</span>
+        <p>The Architects have no single headquarters. No logo. No CEO. They are a method — deployed by anyone with the
+          means and the motive to guide behavior at scale. Governments run Architect playbooks. Corporations run
+          Architect playbooks. Even movements built on liberation can fall into the pattern. The method is the enemy.
+          The
+          moment you see it, you are no longer a civilian. You are a Metacognate. Welcome to the resistance.</p>
       </div>
     </div>
   </section>
@@ -74,29 +175,39 @@
       <span class="section-label">Briefing</span>
       <h2 class="section-title">What Is This?</h2>
       <p class="section-subtitle">
-        Your brain uses shortcuts to process a world of infinite information. These shortcuts — called heuristics and biases — are efficient, but they have well-documented blind spots. And those blind spots are being exploited at scale.
+        Your brain uses shortcuts to process a world of infinite information. These shortcuts — called heuristics and
+        biases — are efficient, but they have well-documented blind spots. And those blind spots are being exploited at
+        scale.
       </p>
 
       <div class="explainer__grid">
         <div class="explainer__card">
           <div class="explainer__card-icon" aria-hidden="true">🧠</div>
           <h3 class="explainer__card-title">Mental Shortcuts</h3>
-          <p>Humans don't evaluate every decision from scratch. We rely on pattern recognition, emotional signals, and social cues. These shortcuts kept our ancestors alive — but they weren't designed for targeted advertising, algorithmic feeds, or political spin.</p>
+          <p>Humans don't evaluate every decision from scratch. We rely on pattern recognition, emotional signals, and
+            social cues. These shortcuts kept our ancestors alive — but they weren't designed for targeted advertising,
+            algorithmic feeds, or political spin.</p>
         </div>
         <div class="explainer__card">
           <div class="explainer__card-icon" aria-hidden="true">🎯</div>
           <h3 class="explainer__card-title">Exploitable Patterns</h3>
-          <p>Marketers, platform designers, and rhetoricians study these patterns professionally. They deploy techniques that bypass your critical thinking — not because you're gullible, but because the exploits target hardware-level cognition.</p>
+          <p>Marketers, platform designers, and rhetoricians study these patterns professionally. They deploy techniques
+            that bypass your critical thinking — not because you're gullible, but because the exploits target
+            hardware-level cognition.</p>
         </div>
         <div class="explainer__card">
           <div class="explainer__card-icon" aria-hidden="true">🔍</div>
           <h3 class="explainer__card-title">Metacognition</h3>
-          <p><strong>Thinking about your thinking.</strong> The ability to notice when a cognitive shortcut is being triggered — and pause before it runs. It's not about distrusting everything. It's about seeing the mechanism while it's in motion.</p>
+          <p><strong>Thinking about your thinking.</strong> The ability to notice when a cognitive shortcut is being
+            triggered — and pause before it runs. It's not about distrusting everything. It's about seeing the mechanism
+            while it's in motion.</p>
         </div>
         <div class="explainer__card">
           <div class="explainer__card-icon" aria-hidden="true">💉</div>
           <h3 class="explainer__card-title">Inoculation</h3>
-          <p>Like a vaccine exposes you to a weakened virus, cognitive inoculation exposes you to manipulation techniques in a safe context — so you recognize them in the wild. That's what the archives and training below are designed to do.</p>
+          <p>Like a vaccine exposes you to a weakened virus, cognitive inoculation exposes you to manipulation
+            techniques in a safe context — so you recognize them in the wild. That's what the archives and training
+            below are designed to do.</p>
         </div>
       </div>
     </div>
@@ -108,7 +219,8 @@
       <span class="section-label">Intelligence Database</span>
       <h2 class="section-title">The Archives</h2>
       <p class="section-subtitle">
-        Classified dossiers on active cognitive exploits. Each file documents the mechanism, real-world deployment, and a practical counter-habit.
+        Classified dossiers on active cognitive exploits. Each file documents the mechanism, real-world deployment, and
+        a practical counter-habit.
       </p>
       <div class="filter-bar" id="archive-filters" role="toolbar" aria-label="Filter archives by category">
         <!-- Populated by JS -->
@@ -135,7 +247,8 @@
       <span class="section-label">Training Module 01</span>
       <h2 class="section-title">Spot the Exploit</h2>
       <p class="section-subtitle">
-        Examine the mock product page below. Click the elements that contain manipulation tactics. Can you find them all?
+        Examine the mock product page below. Click the elements that contain manipulation tactics. Can you find them
+        all?
       </p>
       <div class="sim-container" id="exploit-sim">
         <!-- Populated by JS -->
@@ -149,7 +262,8 @@
       <span class="section-label">Training Module 02</span>
       <h2 class="section-title">Debate Decoder</h2>
       <p class="section-subtitle">
-        Read each statement. Identify the rhetorical fallacy at work. Think carefully — these are designed to sound persuasive.
+        Read each statement. Identify the rhetorical fallacy at work. Think carefully — these are designed to sound
+        persuasive.
       </p>
       <div class="sim-container" id="debate-sim">
         <!-- Populated by JS -->
@@ -184,42 +298,48 @@
           <span class="field-guide-item__icon" aria-hidden="true">⏸</span>
           <div class="field-guide-item__text">
             <div class="field-guide-item__title">Pause Before Urgency</div>
-            <p class="field-guide-item__desc">When you feel pressure to act now, that's the moment to slow down. Urgency is the oldest exploit in the book.</p>
+            <p class="field-guide-item__desc">When you feel pressure to act now, that's the moment to slow down. Urgency
+              is the oldest exploit in the book.</p>
           </div>
         </div>
         <div class="field-guide-item">
           <span class="field-guide-item__icon" aria-hidden="true">🔤</span>
           <div class="field-guide-item__text">
             <div class="field-guide-item__title">Translate Emotional Language</div>
-            <p class="field-guide-item__desc">Restate charged claims in neutral terms. If the argument collapses without the emotion, it was built on it.</p>
+            <p class="field-guide-item__desc">Restate charged claims in neutral terms. If the argument collapses without
+              the emotion, it was built on it.</p>
           </div>
         </div>
         <div class="field-guide-item">
           <span class="field-guide-item__icon" aria-hidden="true">📊</span>
           <div class="field-guide-item__text">
             <div class="field-guide-item__title">Check Base Rates</div>
-            <p class="field-guide-item__desc">One dramatic story isn't data. Ask: how common is this actually? Availability bias thrives on vivid examples.</p>
+            <p class="field-guide-item__desc">One dramatic story isn't data. Ask: how common is this actually?
+              Availability bias thrives on vivid examples.</p>
           </div>
         </div>
         <div class="field-guide-item">
           <span class="field-guide-item__icon" aria-hidden="true">🔄</span>
           <div class="field-guide-item__text">
             <div class="field-guide-item__title">Seek Disconfirming Evidence</div>
-            <p class="field-guide-item__desc">Actively look for information that challenges your current belief. If your sources never disagree with you, something's wrong.</p>
+            <p class="field-guide-item__desc">Actively look for information that challenges your current belief. If your
+              sources never disagree with you, something's wrong.</p>
           </div>
         </div>
         <div class="field-guide-item">
           <span class="field-guide-item__icon" aria-hidden="true">🤝</span>
           <div class="field-guide-item__text">
             <div class="field-guide-item__title">Steelman Before Criticizing</div>
-            <p class="field-guide-item__desc">Before attacking a position, express the strongest version of it. If you can't, you may not understand it yet.</p>
+            <p class="field-guide-item__desc">Before attacking a position, express the strongest version of it. If you
+              can't, you may not understand it yet.</p>
           </div>
         </div>
         <div class="field-guide-item">
           <span class="field-guide-item__icon" aria-hidden="true">⚖️</span>
           <div class="field-guide-item__text">
             <div class="field-guide-item__title">Reject Forced Binaries</div>
-            <p class="field-guide-item__desc">Most real decisions aren't either/or. If someone says you must choose A or B, ask what C, D, and E look like.</p>
+            <p class="field-guide-item__desc">Most real decisions aren't either/or. If someone says you must choose A or
+              B, ask what C, D, and E look like.</p>
           </div>
         </div>
       </div>
@@ -237,49 +357,66 @@
       <span class="section-label">Credibility Register</span>
       <h2 class="section-title">Sources &amp; Further Reading</h2>
       <p class="section-subtitle">
-        The tactics documented here are grounded in decades of peer-reviewed research. These are some of the foundational works.
+        The tactics documented here are grounded in decades of peer-reviewed research. These are some of the
+        foundational works.
       </p>
       <div class="sources__grid">
-        <div class="source-card">
+        <a class="source-card" href="https://en.wikipedia.org/wiki/Prospect_theory" target="_blank"
+          rel="noopener noreferrer">
           <div class="source-card__author">Daniel Kahneman &amp; Amos Tversky</div>
           <div class="source-card__work">"Prospect Theory: An Analysis of Decision under Risk" (1979)</div>
-          <p class="source-card__note">Foundational work on cognitive biases and framing effects. Among the earliest Metacognates to systematically map how human judgment deviates from rationality.</p>
-        </div>
-        <div class="source-card">
+          <p class="source-card__note">Foundational work on cognitive biases and framing effects. Among the earliest
+            Metacognates to systematically map how human judgment deviates from rationality.</p>
+        </a>
+        <a class="source-card" href="https://en.wikipedia.org/wiki/Asch_conformity_experiments" target="_blank"
+          rel="noopener noreferrer">
           <div class="source-card__author">Solomon Asch</div>
           <div class="source-card__work">Conformity Experiments (1951)</div>
-          <p class="source-card__note">Demonstrated how social pressure can override individual perception. Asch's work exposed one of the Architects' oldest tools: the manufactured consensus.</p>
-        </div>
-        <div class="source-card">
+          <p class="source-card__note">Demonstrated how social pressure can override individual perception. Asch's work
+            exposed one of the Architects' oldest tools: the manufactured consensus.</p>
+        </a>
+        <a class="source-card" href="https://en.wikipedia.org/wiki/Milgram_experiment" target="_blank"
+          rel="noopener noreferrer">
           <div class="source-card__author">Stanley Milgram</div>
           <div class="source-card__work">Obedience to Authority (1963)</div>
-          <p class="source-card__note">Revealed how authority cues can override personal ethics. Milgram mapped the exploit before most people knew there was a system to exploit.</p>
-        </div>
-        <div class="source-card">
+          <p class="source-card__note">Revealed how authority cues can override personal ethics. Milgram mapped the
+            exploit before most people knew there was a system to exploit.</p>
+        </a>
+        <a class="source-card" href="https://en.wikipedia.org/wiki/Wason_selection_task" target="_blank"
+          rel="noopener noreferrer">
           <div class="source-card__author">Peter Wason</div>
           <div class="source-card__work">Wason Selection Task (1966)</div>
-          <p class="source-card__note">Classic demonstration of confirmation bias — our tendency to seek evidence that supports what we already believe, rather than testing it.</p>
-        </div>
-        <div class="source-card">
+          <p class="source-card__note">Classic demonstration of confirmation bias — our tendency to seek evidence that
+            supports what we already believe, rather than testing it.</p>
+        </a>
+        <a class="source-card" href="https://en.wikipedia.org/wiki/Blind_audition" target="_blank"
+          rel="noopener noreferrer">
           <div class="source-card__author">Claudia Goldin &amp; Cecilia Rouse</div>
           <div class="source-card__work">"Orchestrating Impartiality" (2000)</div>
-          <p class="source-card__note">Showed that blind auditions increased the selection of women in orchestras — evidence that identity-blind evaluation reduces bias in practice.</p>
-        </div>
-        <div class="source-card">
+          <p class="source-card__note">Showed that blind auditions increased the selection of women in orchestras —
+            evidence that identity-blind evaluation reduces bias in practice.</p>
+        </a>
+        <a class="source-card" href="https://en.wikipedia.org/wiki/Learned_helplessness" target="_blank"
+          rel="noopener noreferrer">
           <div class="source-card__author">Martin Seligman</div>
           <div class="source-card__work">Learned Helplessness (1967)</div>
-          <p class="source-card__note">Documented how repeated failure leads organisms to stop trying — even when escape becomes possible. The psychological basis for "sludge" tactics in modern UX.</p>
-        </div>
-        <div class="source-card">
+          <p class="source-card__note">Documented how repeated failure leads organisms to stop trying — even when escape
+            becomes possible. The psychological basis for "sludge" tactics in modern UX.</p>
+        </a>
+        <a class="source-card" href="https://en.wikipedia.org/wiki/Robert_Cialdini" target="_blank"
+          rel="noopener noreferrer">
           <div class="source-card__author">Robert Cialdini</div>
           <div class="source-card__work">"Influence: The Psychology of Persuasion" (1984)</div>
-          <p class="source-card__note">Catalogued the six principles of persuasion used across sales, marketing, and social engineering. One of the clearest field manuals on how the Architects operate.</p>
-        </div>
-        <div class="source-card">
+          <p class="source-card__note">Catalogued the six principles of persuasion used across sales, marketing, and
+            social engineering. One of the clearest field manuals on how the Architects operate.</p>
+        </a>
+        <a class="source-card" href="https://en.wikipedia.org/wiki/Inoculation_theory" target="_blank"
+          rel="noopener noreferrer">
           <div class="source-card__author">Sander van der Linden</div>
           <div class="source-card__work">Inoculation Theory Research (2017–present)</div>
-          <p class="source-card__note">Modern research on "prebunking" — showing that exposing people to weakened misinformation techniques builds resilience against future manipulation.</p>
-        </div>
+          <p class="source-card__note">Modern research on "prebunking" — showing that exposing people to weakened
+            misinformation techniques builds resilience against future manipulation.</p>
+        </a>
       </div>
     </div>
   </section>
@@ -300,4 +437,5 @@
   <script src="js/blind-protocol.js"></script>
   <script src="js/main.js"></script>
 </body>
+
 </html>

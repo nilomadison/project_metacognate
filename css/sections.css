@@ -2,6 +2,78 @@
    METACOGNATE — Section Styles
    ============================================ */
 
+/* --- Intro Overlay --- */
+.intro-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    background: var(--bg-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-6);
+    opacity: 1;
+    transition: opacity 0.6s ease;
+}
+
+.intro-overlay:not(.active) {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.intro-panel {
+    max-width: 520px;
+    width: 100%;
+    text-align: center;
+}
+
+.intro-panel__label {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--text-muted);
+    margin-bottom: var(--space-6);
+}
+
+.intro-panel__title {
+    font-size: var(--text-3xl);
+    font-weight: 700;
+    margin-bottom: var(--space-8);
+    color: var(--text-primary);
+}
+
+.intro-panel__body {
+    margin-bottom: var(--space-8);
+}
+
+.intro-panel__body p {
+    font-size: var(--text-base);
+    color: var(--text-secondary);
+    line-height: var(--leading-relaxed);
+    margin-bottom: var(--space-4);
+}
+
+.intro-panel__body p:last-child {
+    margin-bottom: 0;
+}
+
+.intro-panel__note {
+    font-style: italic;
+    color: var(--text-muted) !important;
+}
+
+.intro-panel__enter {
+    margin-top: var(--space-4);
+}
+
+/* Body scroll lock while intro is visible */
+body.intro-locked {
+    overflow: hidden;
+}
+
+
 /* --- Navigation --- */
 .site-nav {
     position: fixed;
@@ -225,6 +297,205 @@
     margin-bottom: 0;
 }
 
+/* --- The Quiet War (Lore) --- */
+.quiet-war {
+    border-top: 1px solid var(--border);
+}
+
+.quiet-war__intro {
+    max-width: 720px;
+    margin: 0 auto var(--space-10);
+    font-size: var(--text-lg);
+    color: var(--text-secondary);
+    line-height: var(--leading-relaxed);
+    text-align: center;
+}
+
+.quiet-war__intro strong {
+    color: var(--text-primary);
+}
+
+.quiet-war__factions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-8);
+    margin-bottom: var(--space-10);
+}
+
+.faction-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-6);
+    position: relative;
+    overflow: hidden;
+    transition: all var(--transition-normal);
+}
+
+.faction-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    transition: height var(--transition-slow), opacity var(--transition-slow);
+}
+
+.faction-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--border-hover);
+}
+
+/* --- Architects Card --- */
+.faction-card--architects::before {
+    background: linear-gradient(90deg, var(--ice-blue), var(--ice-blue-dim), transparent);
+    opacity: 0.8;
+}
+
+.faction-card--architects:hover::before {
+    height: 4px;
+    opacity: 1;
+}
+
+.faction-card--architects:hover {
+    box-shadow: 0 0 30px var(--ice-blue-glow), 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.faction-card--architects .faction-card__name {
+    color: var(--ice-blue);
+}
+
+.faction-card--architects .faction-card__label {
+    color: var(--ice-blue-dim);
+    border-bottom-color: rgba(192, 216, 240, 0.15);
+}
+
+.faction-card--architects .faction-card__vibe {
+    color: var(--ice-blue-dim);
+}
+
+/* --- Breakers Card --- */
+.faction-card--breakers::before {
+    background: linear-gradient(90deg, var(--accent), var(--accent-dim), transparent);
+    opacity: 0.8;
+}
+
+.faction-card--breakers:hover::before {
+    height: 4px;
+    opacity: 1;
+}
+
+.faction-card--breakers:hover {
+    box-shadow: 0 0 30px var(--accent-glow), var(--shadow-glow);
+}
+
+.faction-card--breakers .faction-card__name {
+    color: var(--accent);
+}
+
+.faction-card--breakers .faction-card__label {
+    color: var(--accent-dim);
+    border-bottom-color: rgba(0, 229, 199, 0.15);
+}
+
+.faction-card--breakers .faction-card__vibe {
+    color: var(--accent-dim);
+}
+
+/* --- Card internals --- */
+.faction-card__header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    margin-bottom: var(--space-2);
+}
+
+.faction-card__icon {
+    font-size: var(--text-2xl);
+}
+
+.faction-card__name {
+    font-family: var(--font-heading);
+    font-size: var(--text-2xl);
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.faction-card__vibe {
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    font-style: italic;
+    letter-spacing: 0.08em;
+    margin-bottom: var(--space-5);
+}
+
+.faction-card__block {
+    margin-bottom: var(--space-4);
+}
+
+.faction-card__block:last-child {
+    margin-bottom: 0;
+}
+
+.faction-card__label {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    margin-bottom: var(--space-2);
+    padding-bottom: var(--space-1);
+    border-bottom: 1px solid var(--border);
+}
+
+.faction-card__block p {
+    font-size: var(--text-sm);
+    color: var(--text-secondary);
+    line-height: var(--leading-relaxed);
+    margin-bottom: 0;
+}
+
+/* --- Stakes callout --- */
+.quiet-war__stakes {
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: var(--radius-md);
+    padding: var(--space-6);
+    position: relative;
+}
+
+.quiet-war__stakes-label {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--amber);
+    margin-bottom: var(--space-4);
+    animation: pulse-text 3s ease-in-out infinite;
+}
+
+@keyframes pulse-text {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.6;
+    }
+}
+
+.quiet-war__stakes p {
+    font-size: var(--text-sm);
+    line-height: var(--leading-relaxed);
+    color: var(--text-secondary);
+    margin-bottom: 0;
+}
+
 /* --- Archives Section --- */
 .archives-grid {
     display: grid;
@@ -418,10 +689,14 @@
     border-radius: var(--radius-md);
     padding: var(--space-4) var(--space-5);
     transition: border-color var(--transition-fast);
+    display: block;
+    text-decoration: none;
+    cursor: pointer;
 }
 
 .source-card:hover {
     border-color: var(--border-hover);
+    text-decoration: none;
 }
 
 .source-card__author {
@@ -495,6 +770,10 @@
     }
 
     .archives-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .quiet-war__factions {
         grid-template-columns: 1fr;
     }
 

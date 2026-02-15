@@ -3,6 +3,7 @@
    ============================================ */
 
 document.addEventListener('DOMContentLoaded', () => {
+    initIntroOverlay();
     initTypingEffect();
     initNav();
     initScrollAnimations();
@@ -12,6 +13,26 @@ document.addEventListener('DOMContentLoaded', () => {
     initDebateSim();
     initBlindProtocol();
 });
+
+// ---- Intro Overlay ----
+function initIntroOverlay() {
+    const overlay = document.getElementById('intro-overlay');
+    const enterBtn = document.getElementById('intro-enter');
+    if (!overlay || !enterBtn) return;
+
+    // Lock scroll while overlay is active
+    document.body.classList.add('intro-locked');
+
+    enterBtn.addEventListener('click', () => {
+        overlay.classList.remove('active');
+        document.body.classList.remove('intro-locked');
+
+        // Remove from DOM after fade-out transition
+        overlay.addEventListener('transitionend', () => {
+            overlay.remove();
+        }, { once: true });
+    });
+}
 
 // ---- Hero Typing Effect ----
 function initTypingEffect() {
