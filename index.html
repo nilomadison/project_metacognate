@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>METACOGNATE — Learn to See the Strings</title>
+  <meta name="description" content="An interactive cognitive literacy tool. Recognize manipulation tactics used in marketing, media, rhetoric, and digital design. Build metacognitive habits that protect your thinking.">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="METACOGNATE — Learn to See the Strings">
+  <meta property="og:description" content="You are exposed daily to psychological triggers designed to guide your behavior. This site trains you to see them.">
+  <meta property="og:image" content="assets/og-image.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="METACOGNATE — Learn to See the Strings">
+  <meta name="twitter:description" content="An interactive cognitive literacy tool. Train your mind to recognize exploitation patterns.">
+  <meta name="twitter:image" content="assets/og-image.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+</head>
+<body>
+
+  <!-- ==================== NAV ==================== -->
+  <nav class="site-nav" id="site-nav" role="navigation" aria-label="Main navigation">
+    <div class="site-nav__inner">
+      <a href="#hero" class="site-nav__brand">METACOGNATE</a>
+      <button class="nav-mobile-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="site-nav__links" id="nav-links">
+        <li><a href="#what-is-this" class="site-nav__link">Protocol</a></li>
+        <li><a href="#archives" class="site-nav__link">Archives</a></li>
+        <li><a href="#sim-exploit" class="site-nav__link">Training</a></li>
+        <li><a href="#field-guide" class="site-nav__link">Field Guide</a></li>
+        <li><a href="#sources" class="site-nav__link">Sources</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero section" id="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__content">
+      <div class="hero__status">
+        <span class="hero__status-dot" aria-hidden="true"></span>
+        <span>System Override Detected</span>
+      </div>
+      <h1 class="hero__headline">
+        <span id="hero-typed"></span><span class="hero__cursor" aria-hidden="true"></span>
+      </h1>
+      <p class="hero__subtext">
+        You are exposed daily to psychological triggers designed to guide your behavior.
+        Most of them work because you don't see them.
+      </p>
+      <div class="hero__actions">
+        <a href="#what-is-this" class="btn btn-primary" id="cta-wakeup">Initiate Wake-Up Protocol</a>
+        <a href="#" class="btn btn-secondary" id="cta-autopilot">Remain on Autopilot</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== WHAT IS THIS ==================== -->
+  <section class="explainer section" id="what-is-this">
+    <div class="container fade-in">
+      <span class="section-label">Briefing</span>
+      <h2 class="section-title">What Is This?</h2>
+      <p class="section-subtitle">
+        Your brain uses shortcuts to process a world of infinite information. These shortcuts — called heuristics and biases — are efficient, but they have well-documented blind spots. And those blind spots are being exploited at scale.
+      </p>
+
+      <div class="explainer__grid">
+        <div class="explainer__card">
+          <div class="explainer__card-icon" aria-hidden="true">🧠</div>
+          <h3 class="explainer__card-title">Mental Shortcuts</h3>
+          <p>Humans don't evaluate every decision from scratch. We rely on pattern recognition, emotional signals, and social cues. These shortcuts kept our ancestors alive — but they weren't designed for targeted advertising, algorithmic feeds, or political spin.</p>
+        </div>
+        <div class="explainer__card">
+          <div class="explainer__card-icon" aria-hidden="true">🎯</div>
+          <h3 class="explainer__card-title">Exploitable Patterns</h3>
+          <p>Marketers, platform designers, and rhetoricians study these patterns professionally. They deploy techniques that bypass your critical thinking — not because you're gullible, but because the exploits target hardware-level cognition.</p>
+        </div>
+        <div class="explainer__card">
+          <div class="explainer__card-icon" aria-hidden="true">🔍</div>
+          <h3 class="explainer__card-title">Metacognition</h3>
+          <p><strong>Thinking about your thinking.</strong> The ability to notice when a cognitive shortcut is being triggered — and pause before it runs. It's not about distrusting everything. It's about seeing the mechanism while it's in motion.</p>
+        </div>
+        <div class="explainer__card">
+          <div class="explainer__card-icon" aria-hidden="true">💉</div>
+          <h3 class="explainer__card-title">Inoculation</h3>
+          <p>Like a vaccine exposes you to a weakened virus, cognitive inoculation exposes you to manipulation techniques in a safe context — so you recognize them in the wild. That's what the archives and training below are designed to do.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ARCHIVES ==================== -->
+  <section class="section" id="archives">
+    <div class="container fade-in">
+      <span class="section-label">Intelligence Database</span>
+      <h2 class="section-title">The Archives</h2>
+      <p class="section-subtitle">
+        Classified dossiers on active cognitive exploits. Each file documents the mechanism, real-world deployment, and a practical counter-habit.
+      </p>
+      <div class="filter-bar" id="archive-filters" role="toolbar" aria-label="Filter archives by category">
+        <!-- Populated by JS -->
+      </div>
+      <div class="archives-grid" id="archive-grid">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Archive Detail Modal -->
+  <div class="modal-overlay" id="archive-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal">
+      <button class="modal__close" id="modal-close" aria-label="Close">&times;</button>
+      <div id="modal-content">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SIMULATION 1: SPOT THE EXPLOIT ==================== -->
+  <section class="section sim-section" id="sim-exploit">
+    <div class="container fade-in">
+      <span class="section-label">Training Module 01</span>
+      <h2 class="section-title">Spot the Exploit</h2>
+      <p class="section-subtitle">
+        Examine the mock product page below. Click the elements that contain manipulation tactics. Can you find them all?
+      </p>
+      <div class="sim-container" id="exploit-sim">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SIMULATION 2: DEBATE DECODER ==================== -->
+  <section class="section sim-section" id="sim-debate">
+    <div class="container fade-in">
+      <span class="section-label">Training Module 02</span>
+      <h2 class="section-title">Debate Decoder</h2>
+      <p class="section-subtitle">
+        Read each statement. Identify the rhetorical fallacy at work. Think carefully — these are designed to sound persuasive.
+      </p>
+      <div class="sim-container" id="debate-sim">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BLIND PROTOCOL ==================== -->
+  <section class="section blind-protocol" id="blind-protocol">
+    <div class="container fade-in">
+      <span class="section-label">Protocol: Identity-Blind Evaluation</span>
+      <h2 class="section-title">The Blind Protocol</h2>
+      <p class="section-subtitle">
+        Read the following policy proposal. Evaluate it on its merits alone — then see what happens.
+      </p>
+      <div id="blind-protocol-app">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FIELD GUIDE ==================== -->
+  <section class="section field-guide" id="field-guide">
+    <div class="container fade-in">
+      <span class="section-label">Operational Handbook</span>
+      <h2 class="section-title">The Metacognate's Field Guide</h2>
+      <p class="section-subtitle">
+        Six habits to carry with you. These won't make you cynical — they'll make you clear-eyed.
+      </p>
+      <div class="field-guide__list">
+        <div class="field-guide-item">
+          <span class="field-guide-item__icon" aria-hidden="true">⏸</span>
+          <div class="field-guide-item__text">
+            <div class="field-guide-item__title">Pause Before Urgency</div>
+            <p class="field-guide-item__desc">When you feel pressure to act now, that's the moment to slow down. Urgency is the oldest exploit in the book.</p>
+          </div>
+        </div>
+        <div class="field-guide-item">
+          <span class="field-guide-item__icon" aria-hidden="true">🔤</span>
+          <div class="field-guide-item__text">
+            <div class="field-guide-item__title">Translate Emotional Language</div>
+            <p class="field-guide-item__desc">Restate charged claims in neutral terms. If the argument collapses without the emotion, it was built on it.</p>
+          </div>
+        </div>
+        <div class="field-guide-item">
+          <span class="field-guide-item__icon" aria-hidden="true">📊</span>
+          <div class="field-guide-item__text">
+            <div class="field-guide-item__title">Check Base Rates</div>
+            <p class="field-guide-item__desc">One dramatic story isn't data. Ask: how common is this actually? Availability bias thrives on vivid examples.</p>
+          </div>
+        </div>
+        <div class="field-guide-item">
+          <span class="field-guide-item__icon" aria-hidden="true">🔄</span>
+          <div class="field-guide-item__text">
+            <div class="field-guide-item__title">Seek Disconfirming Evidence</div>
+            <p class="field-guide-item__desc">Actively look for information that challenges your current belief. If your sources never disagree with you, something's wrong.</p>
+          </div>
+        </div>
+        <div class="field-guide-item">
+          <span class="field-guide-item__icon" aria-hidden="true">🤝</span>
+          <div class="field-guide-item__text">
+            <div class="field-guide-item__title">Steelman Before Criticizing</div>
+            <p class="field-guide-item__desc">Before attacking a position, express the strongest version of it. If you can't, you may not understand it yet.</p>
+          </div>
+        </div>
+        <div class="field-guide-item">
+          <span class="field-guide-item__icon" aria-hidden="true">⚖️</span>
+          <div class="field-guide-item__text">
+            <div class="field-guide-item__title">Reject Forced Binaries</div>
+            <p class="field-guide-item__desc">Most real decisions aren't either/or. If someone says you must choose A or B, ask what C, D, and E look like.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="field-guide__share">
+        <p class="field-guide__quote">"Learn to see the strings."</p>
+        <p><small>Think someone could benefit from this? Share the field guide.</small></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SOURCES ==================== -->
+  <section class="section sources" id="sources">
+    <div class="container fade-in">
+      <span class="section-label">Credibility Register</span>
+      <h2 class="section-title">Sources &amp; Further Reading</h2>
+      <p class="section-subtitle">
+        The tactics documented here are grounded in decades of peer-reviewed research. These are some of the foundational works.
+      </p>
+      <div class="sources__grid">
+        <div class="source-card">
+          <div class="source-card__author">Daniel Kahneman &amp; Amos Tversky</div>
+          <div class="source-card__work">"Prospect Theory: An Analysis of Decision under Risk" (1979)</div>
+          <p class="source-card__note">Foundational work on cognitive biases and framing effects. Among the earliest Metacognates to systematically map how human judgment deviates from rationality.</p>
+        </div>
+        <div class="source-card">
+          <div class="source-card__author">Solomon Asch</div>
+          <div class="source-card__work">Conformity Experiments (1951)</div>
+          <p class="source-card__note">Demonstrated how social pressure can override individual perception. Asch's work exposed one of the Architects' oldest tools: the manufactured consensus.</p>
+        </div>
+        <div class="source-card">
+          <div class="source-card__author">Stanley Milgram</div>
+          <div class="source-card__work">Obedience to Authority (1963)</div>
+          <p class="source-card__note">Revealed how authority cues can override personal ethics. Milgram mapped the exploit before most people knew there was a system to exploit.</p>
+        </div>
+        <div class="source-card">
+          <div class="source-card__author">Peter Wason</div>
+          <div class="source-card__work">Wason Selection Task (1966)</div>
+          <p class="source-card__note">Classic demonstration of confirmation bias — our tendency to seek evidence that supports what we already believe, rather than testing it.</p>
+        </div>
+        <div class="source-card">
+          <div class="source-card__author">Claudia Goldin &amp; Cecilia Rouse</div>
+          <div class="source-card__work">"Orchestrating Impartiality" (2000)</div>
+          <p class="source-card__note">Showed that blind auditions increased the selection of women in orchestras — evidence that identity-blind evaluation reduces bias in practice.</p>
+        </div>
+        <div class="source-card">
+          <div class="source-card__author">Martin Seligman</div>
+          <div class="source-card__work">Learned Helplessness (1967)</div>
+          <p class="source-card__note">Documented how repeated failure leads organisms to stop trying — even when escape becomes possible. The psychological basis for "sludge" tactics in modern UX.</p>
+        </div>
+        <div class="source-card">
+          <div class="source-card__author">Robert Cialdini</div>
+          <div class="source-card__work">"Influence: The Psychology of Persuasion" (1984)</div>
+          <p class="source-card__note">Catalogued the six principles of persuasion used across sales, marketing, and social engineering. One of the clearest field manuals on how the Architects operate.</p>
+        </div>
+        <div class="source-card">
+          <div class="source-card__author">Sander van der Linden</div>
+          <div class="source-card__work">Inoculation Theory Research (2017–present)</div>
+          <p class="source-card__note">Modern research on "prebunking" — showing that exposing people to weakened misinformation techniques builds resilience against future manipulation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="divider" style="margin-bottom: var(--space-6);"></div>
+      <p>METACOGNATE — Cognitive Literacy Project</p>
+      <p style="margin-top: var(--space-2);">Think clearly. See the strings. Pass it on.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/archives.js"></script>
+  <script src="js/sim-exploit.js"></script>
+  <script src="js/sim-debate.js"></script>
+  <script src="js/blind-protocol.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

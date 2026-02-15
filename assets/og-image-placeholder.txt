@@ -1,0 +1,6 @@
+Placeholder: OG image generation was unavailable at build time.
+Generate a 1200x630px dark preview card with:
+- Background: #0a0e17
+- "METACOGNATE" in cyan #00e5c7 (Space Grotesk or similar)
+- Tagline: "Learn to see the strings."
+- Subtle scanline overlay
