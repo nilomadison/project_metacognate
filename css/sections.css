@@ -583,9 +583,9 @@ body.intro-locked {
     }
 }
 
-.mock-element__label {
-    font-size: var(--text-sm);
-    color: var(--text-secondary);
+.mock-element.cleared {
+    border-color: var(--border-hover);
+    opacity: 0.6;
 }
 
 .mock-element__tactic {
@@ -596,7 +596,8 @@ body.intro-locked {
     margin-top: var(--space-2);
 }
 
-.mock-element.found .mock-element__tactic {
+.mock-element.found .mock-element__tactic,
+.mock-element.cleared .mock-element__tactic {
     display: block;
 }
 

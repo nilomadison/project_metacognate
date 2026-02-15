@@ -3,22 +3,22 @@
    ============================================ */
 
 const BLIND_PROTOCOL_DATA = {
-    policy: `"All public universities should implement standardized, identity-blind admissions review for the initial screening round. Applicant names, photographs, and demographic identifiers would be removed from applications before academic and extracurricular evaluation. Identifying information would be restored only after the initial merit-based ranking is complete, at which point holistic review — including socioeconomic context — may be applied as a secondary factor."`,
-    revealPartyA: 'The Progressive Policy Institute',
-    revealPartyB: 'The Heritage Foundation',
-    lesson: `Notice what happened. The same policy text — the same words, the same proposal — may feel different depending on who you imagine proposed it. This is <strong>source bias</strong> in action: we evaluate ideas partly based on the identity of the source, not just the content.`,
-    deeperLesson: `Identity-blind evaluation isn't a political position. It's a cognitive discipline. Goldin and Rouse demonstrated that blind auditions increased women's selection in orchestras by 25–46%. The technique works because it removes the exploit — the mental shortcut that substitutes "who said it" for "is it sound."`,
-    habit: 'Before evaluating any proposal, try to imagine it coming from someone you distrust. If your reaction changes, your evaluation was contaminated by source bias — not evidence.'
+  policy: `"All public universities should implement standardized, identity-blind admissions review for the initial screening round. Applicant names, photographs, and demographic identifiers would be removed from applications before academic and extracurricular evaluation. Identifying information would be restored only after the initial merit-based ranking is complete, at which point holistic review — including socioeconomic context — may be applied as a secondary factor."`,
+  revealPartyA: 'The Progressive Policy Institute',
+  revealPartyB: 'The Heritage Foundation',
+  lesson: `Notice what happened. The same policy text — the same words, the same proposal — may feel different depending on who you imagine proposed it. This is <strong>source bias</strong> in action: we evaluate ideas partly based on the identity of the source, not just the content.`,
+  deeperLesson: `Identity-blind evaluation isn't a political position. It's a cognitive discipline. Goldin and Rouse found that blind auditions significantly increased the proportion of women advancing in orchestral hiring. The technique works because it removes the exploit — the mental shortcut that substitutes "who said it" for "is it sound."`,
+  habit: 'Before evaluating any proposal, try to imagine it coming from someone you distrust. If your reaction changes, your evaluation was contaminated by source bias — not evidence.'
 };
 
 function initBlindProtocol() {
-    const app = document.getElementById('blind-protocol-app');
-    if (!app) return;
+  const app = document.getElementById('blind-protocol-app');
+  if (!app) return;
 
-    let userVote = null;
+  let userVote = null;
 
-    function renderStage1() {
-        app.innerHTML = `
+  function renderStage1() {
+    app.innerHTML = `
       <div class="blind-protocol__stage active">
         <p style="font-size: var(--text-sm); color: var(--text-muted); font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: var(--space-4);">
           Source: [REDACTED] — Evaluate on merits alone
@@ -36,18 +36,18 @@ function initBlindProtocol() {
       </div>
     `;
 
-        document.getElementById('bp-yes').addEventListener('click', () => {
-            userVote = 'support';
-            renderStage2();
-        });
-        document.getElementById('bp-no').addEventListener('click', () => {
-            userVote = 'oppose';
-            renderStage2();
-        });
-    }
+    document.getElementById('bp-yes').addEventListener('click', () => {
+      userVote = 'support';
+      renderStage2();
+    });
+    document.getElementById('bp-no').addEventListener('click', () => {
+      userVote = 'oppose';
+      renderStage2();
+    });
+  }
 
-    function renderStage2() {
-        app.innerHTML = `
+  function renderStage2() {
+    app.innerHTML = `
       <div class="blind-protocol__stage active">
         <div class="blind-protocol__reveal">
           <div class="blind-protocol__reveal-label">⚠ Source Attribution Revealed</div>
@@ -84,11 +84,11 @@ function initBlindProtocol() {
       </div>
     `;
 
-        document.getElementById('bp-reset').addEventListener('click', () => {
-            userVote = null;
-            renderStage1();
-        });
-    }
+    document.getElementById('bp-reset').addEventListener('click', () => {
+      userVote = null;
+      renderStage1();
+    });
+  }
 
-    renderStage1();
+  renderStage1();
 }

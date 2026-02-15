@@ -16,7 +16,7 @@ const ARCHIVE_DATA = [
     ],
     habit: 'When something "feels true," ask: do I actually have evidence, or have I just heard this many times? Familiarity is not proof.',
     relatedIds: ['framing-effect', 'availability-heuristic', 'social-proof'],
-    pioneer: 'Identified through the work of Hasher, Goldstein & Toppino (1977), early Metacognates who demonstrated that simple repetition — independent of evidence — increases perceived truthfulness.'
+    pioneer: 'In 1977, a team of resistance researchers — Hasher, Goldstein, and Toppino — ran a deceptively simple experiment that blew a hole in the Architects\' playbook. They showed that mere repetition, completely independent of evidence, caused people to rate statements as more truthful. It was the first hard proof that the Architects didn\'t need to be right — they just needed to be relentless.'
   },
   {
     id: 'framing-effect',
@@ -31,7 +31,7 @@ const ARCHIVE_DATA = [
     ],
     habit: 'Reframe every claim in its opposite terms. If the argument only works in one frame, the frame is doing the persuading — not the evidence.',
     relatedIds: ['illusory-truth', 'false-dichotomy', 'straw-man'],
-    pioneer: 'Mapped definitively by Daniel Kahneman and Amos Tversky in their Prospect Theory work (1979) — two foundational Metacognates who revealed how presentation structure shapes human choice at a fundamental level.'
+    pioneer: 'Daniel Kahneman and Amos Tversky weren\'t just academics — they were cartographers mapping invisible architecture. Their Prospect Theory work (1979) proved that the way information is packaged fundamentally rewires how humans choose. The Architects had known this intuitively for centuries. Kahneman and Tversky handed the resistance the blueprints.'
   },
   {
     id: 'availability-heuristic',
@@ -46,7 +46,7 @@ const ARCHIVE_DATA = [
     ],
     habit: 'When you feel certain something is common or dangerous, ask: am I thinking of data, or am I thinking of a story? Check the base rates.',
     relatedIds: ['illusory-truth', 'social-proof', 'scarcity-urgency'],
-    pioneer: 'First described by Amos Tversky and Daniel Kahneman (1973), who demonstrated that humans systematically confuse "easy to recall" with "likely to occur" — a cognitive exploit the Architects have weaponized across media and marketing.'
+    pioneer: 'Tversky and Kahneman struck again in 1973, this time exposing one of the Architects\' most elegant exploits. They proved that humans systematically confuse "easy to recall" with "likely to occur." The implication was devastating: whoever controls the stories you remember controls your perception of reality itself.'
   },
   {
     id: 'authority-bias',
@@ -61,7 +61,7 @@ const ARCHIVE_DATA = [
     ],
     habit: 'Separate the claim from the claimant. Ask: would this argument convince me if a stranger said it? Does this person have domain-specific expertise, or just general authority signals?',
     relatedIds: ['social-proof', 'ad-hominem', 'foot-in-door'],
-    pioneer: 'Stanley Milgram\'s obedience experiments (1963) stand as a landmark in understanding authority\'s power over behavior. As one of the earliest Metacognates to confront this exploit directly, Milgram showed that ordinary people would act against their own conscience under authority pressure.'
+    pioneer: 'Stanley Milgram\'s 1963 experiments remain one of the most unsettling field reports in the resistance archives. He didn\'t just document authority bias — he demonstrated that ordinary, moral people would override their own conscience when instructed by a figure in a lab coat. The Architects didn\'t need loyal soldiers. They just needed the right uniform.'
   },
   {
     id: 'social-proof',
@@ -76,7 +76,7 @@ const ARCHIVE_DATA = [
     ],
     habit: 'Ask: would I make this choice if I were the only one making it? Is the crowd informed, or just large?',
     relatedIds: ['authority-bias', 'illusory-truth', 'scarcity-urgency'],
-    pioneer: 'Solomon Asch\'s conformity experiments (1951) first demonstrated the raw power of social pressure on individual perception. Asch showed that people would deny their own senses to match a group — providing one of the earliest filed reports on this Architects\' tactic.'
+    pioneer: 'Solomon Asch\'s 1951 conformity experiments were a direct confrontation with the Architects\' consensus machinery. He put a single person in a room with confederates who gave obviously wrong answers — and watched as subjects overrode their own eyesight to match the group. Asch proved that you don\'t need to convince someone they\'re wrong. You just need to make them feel alone in being right.'
   },
   {
     id: 'scarcity-urgency',
@@ -91,7 +91,7 @@ const ARCHIVE_DATA = [
     ],
     habit: 'When you feel urgency to act, ask: would I still want this if it were available forever? The time pressure is almost always artificial.',
     relatedIds: ['foot-in-door', 'social-proof', 'availability-heuristic'],
-    pioneer: 'Robert Cialdini identified scarcity as one of the six core influence principles in "Influence" (1984) — a work that essentially reverse-engineered the Architects\' operational playbook for mass persuasion.'
+    pioneer: 'Robert Cialdini went undercover. He infiltrated sales operations, compliance professionals, and fundraising outfits to reverse-engineer the Architects\' methods from the inside. His 1984 book "Influence" identified scarcity as one of six core persuasion principles — essentially publishing the Architects\' operational playbook for anyone willing to read it.'
   },
   {
     id: 'foot-in-door',
@@ -106,7 +106,7 @@ const ARCHIVE_DATA = [
     ],
     habit: 'When you notice a request escalating, pause and evaluate the current ask independently. Ask: would I agree to this if it were the first thing asked of me?',
     relatedIds: ['scarcity-urgency', 'authority-bias', 'learned-helplessness'],
-    pioneer: 'Freedman and Fraser (1966) demonstrated this effect experimentally, showing that compliance with a trivial request dramatically increased compliance with subsequent larger demands — documenting a technique the Architects had been deploying long before it had a name.'
+    pioneer: 'Freedman and Fraser ran their landmark experiment in 1966, proving what the Architects had practiced for generations: get someone to say yes to something trivial, and you\'ve already begun rewriting their identity. The small "yes" isn\'t the goal — it\'s the installation vector for the larger compliance that follows.'
   },
   {
     id: 'learned-helplessness',
@@ -121,7 +121,7 @@ const ARCHIVE_DATA = [
     ],
     habit: 'When you feel "it\'s not worth the effort to change this," recognize that feeling as a design outcome — not a personal failing. The friction is intentional.',
     relatedIds: ['foot-in-door', 'scarcity-urgency', 'false-dichotomy'],
-    pioneer: 'Martin Seligman\'s research (1967) on learned helplessness in animals became a foundational Metacognate insight when applied to human systems — revealing how institutional and UX design can systematically train people to give up.'
+    pioneer: 'Martin Seligman and Steven Maier\'s 1967 experiments uncovered something the Architects had been weaponizing quietly for decades. They showed that organisms subjected to inescapable negative conditions eventually stop trying to escape — even when the door opens. The modern application is chilling: design the exit to be painful enough, and most people will stay in the cage voluntarily.'
   },
   {
     id: 'straw-man',
@@ -136,7 +136,7 @@ const ARCHIVE_DATA = [
     ],
     habit: 'Before accepting a rebuttal, verify: is this person responding to what was actually said, or to their version of it? Steelman the original argument first.',
     relatedIds: ['ad-hominem', 'false-dichotomy', 'motte-bailey'],
-    pioneer: 'Classical logical fallacy documented as far back as Aristotle\'s "Sophistical Refutations" — a text that reads, in retrospect, like one of the earliest field guides to the Architects\' rhetorical operations.'
+    pioneer: 'This exploit has been in the Architects\' arsenal since antiquity. Aristotle documented it in "Sophistical Refutations" — a text that reads, in retrospect, like one of the earliest field manuals for identifying rhetorical manipulation. The tactic has survived millennia because it works on audiences of every era: defeat the argument they didn\'t make, and the crowd cheers anyway.'
   },
   {
     id: 'false-dichotomy',
@@ -151,7 +151,7 @@ const ARCHIVE_DATA = [
     ],
     habit: 'When presented with only two options, always ask: what\'s option C? What would a compromise position look like? The binary is almost never real.',
     relatedIds: ['straw-man', 'framing-effect', 'motte-bailey'],
-    pioneer: 'Formally classified in classical logic, the false dichotomy has been deployed by rhetoricians since antiquity. Modern application in political and commercial discourse has been extensively documented across argumentation theory.'
+    pioneer: 'Formally classified in classical logic, the false dichotomy is one of the Architects\' most reliable tools precisely because of its simplicity. Two options is all the mind wants to handle under pressure. The resistance counter-move is equally simple: always ask what\'s missing from the menu.'
   },
   {
     id: 'motte-bailey',
@@ -166,7 +166,7 @@ const ARCHIVE_DATA = [
     ],
     habit: 'Pin down the actual claim. Ask: "Are you defending the strong version or the weak version? Because those are different arguments." Hold them to the bailey.',
     relatedIds: ['straw-man', 'false-dichotomy', 'ad-hominem'],
-    pioneer: 'Named by philosopher Nicholas Shackel (2005), drawing on the medieval castle analogy. Shackel formalized a pattern that earlier Metacognates recognized informally — a subtle rhetorical maneuver that resists easy detection.'
+    pioneer: 'Philosopher Nicholas Shackel gave this exploit a name in 2005, borrowing from medieval castle architecture — but the resistance had been tracking the pattern long before it had a label. The motte-and-bailey is the rhetorical equivalent of a shape-shifter: the claim changes form the moment you try to pin it down, making it maddeningly difficult to challenge in real time.'
   },
   {
     id: 'ad-hominem',
@@ -181,14 +181,14 @@ const ARCHIVE_DATA = [
     ],
     habit: 'Separate the claim from the claimant. Evaluate the evidence as if it arrived anonymously. If the argument is bad, you should be able to explain why without mentioning who made it.',
     relatedIds: ['straw-man', 'authority-bias', 'motte-bailey'],
-    pioneer: 'Classified since Aristotle and widely documented across the history of logic. The Blind Protocol module elsewhere on this site is itself a direct defense against the ad hominem impulse — evaluating ideas anonymously to neutralize source bias.'
+    pioneer: 'Classified since Aristotle and deployed continuously ever since, ad hominem remains the Architects\' go-to when the evidence isn\'t on their side. Why dismantle an argument when you can dismantle the person? The Blind Protocol training module on this site is itself a direct counter-weapon — it forces you to evaluate ideas stripped of identity, neutralizing the ad hominem impulse at its root.'
   }
 ];
 
 // Tag display config
 const TAG_CONFIG = {
-  'cognitive-bias':  { label: 'Cognitive Bias',     cssClass: 'tag--bias' },
-  'active-exploit':  { label: 'Active Exploit',     cssClass: 'tag--exploit' },
+  'cognitive-bias': { label: 'Cognitive Bias', cssClass: 'tag--bias' },
+  'active-exploit': { label: 'Active Exploit', cssClass: 'tag--exploit' },
   'rhetorical-tactic': { label: 'Rhetorical Tactic', cssClass: 'tag--rhetoric' }
 };
 
@@ -307,9 +307,9 @@ function openArchiveModal(id) {
       <h3 class="modal__section-heading">Related Files</h3>
       <div class="modal__crosslinks">
         ${archive.relatedIds.map(rid => {
-          const related = ARCHIVE_DATA.find(a => a.id === rid);
-          return related ? `<button class="modal__crosslink" data-id="${rid}">${related.name}</button>` : '';
-        }).join('')}
+    const related = ARCHIVE_DATA.find(a => a.id === rid);
+    return related ? `<button class="modal__crosslink" data-id="${rid}">${related.name}</button>` : '';
+  }).join('')}
       </div>
     </div>
   `;
