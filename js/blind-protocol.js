@@ -16,7 +16,13 @@ function initBlindProtocol() {
   if (!app) return;
 
   let userVote = null;
+  let changedMind = null;
+  // Randomly pick one of the two sources for this session
+  const revealedSource = Math.random() < 0.5
+    ? BLIND_PROTOCOL_DATA.revealPartyA
+    : BLIND_PROTOCOL_DATA.revealPartyB;
 
+  /* ── Stage 1: Blind Vote ── */
   function renderStage1() {
     app.innerHTML = `
       <div class="blind-protocol__stage active">
@@ -46,29 +52,59 @@ function initBlindProtocol() {
     });
   }
 
+  /* ── Stage 2: Source Reveal + Reconsider ── */
   function renderStage2() {
     app.innerHTML = `
       <div class="blind-protocol__stage active">
         <div class="blind-protocol__reveal">
           <div class="blind-protocol__reveal-label">⚠ Source Attribution Revealed</div>
-          <p style="font-size: var(--text-lg); color: var(--text-primary); margin-bottom: var(--space-6);">
+          <p style="font-size: var(--text-lg); color: var(--text-primary); margin-bottom: var(--space-4);">
             You chose to <strong style="color: var(--accent);">${userVote}</strong> this proposal.
           </p>
           <p style="font-size: var(--text-base); color: var(--text-secondary); margin-bottom: var(--space-2);">
-            This proposal was attributed to:
+            This proposal was introduced by:
           </p>
-          <div style="display: flex; justify-content: center; gap: var(--space-6); margin: var(--space-6) 0; flex-wrap: wrap;">
+          <div style="display: flex; justify-content: center; margin: var(--space-6) 0;">
             <div style="background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-md); padding: var(--space-4) var(--space-6); text-align: center;">
-              <div style="font-size: var(--text-xs); color: var(--text-muted); font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: var(--space-2);">Scenario A</div>
-              <div style="font-size: var(--text-base); font-weight: 600; color: var(--text-primary);">${BLIND_PROTOCOL_DATA.revealPartyA}</div>
-            </div>
-            <div style="background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-md); padding: var(--space-4) var(--space-6); text-align: center;">
-              <div style="font-size: var(--text-xs); color: var(--text-muted); font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: var(--space-2);">Scenario B</div>
-              <div style="font-size: var(--text-base); font-weight: 600; color: var(--text-primary);">${BLIND_PROTOCOL_DATA.revealPartyB}</div>
+              <div style="font-size: var(--text-lg); font-weight: 600; color: var(--text-primary);">${revealedSource}</div>
             </div>
           </div>
-          <p style="font-size: var(--text-sm); color: var(--amber); font-style: italic; margin-bottom: var(--space-6);">
-            In reality, neither wrote it. The proposal was generated specifically for this exercise. The question isn't who wrote it — it's whether knowing the source would have changed your response.
+          <p style="font-size: var(--text-base); color: var(--text-secondary); text-align: center; margin-bottom: var(--space-6);">
+            Does knowing the source change your position?
+          </p>
+          <div class="blind-protocol__vote-row">
+            <button class="btn btn-primary" id="bp-changed">Yes, I've Changed My Mind</button>
+            <button class="btn btn-secondary" id="bp-stand">No, I Stand By My Answer</button>
+          </div>
+        </div>
+      </div>
+    `;
+
+    document.getElementById('bp-changed').addEventListener('click', () => {
+      changedMind = true;
+      renderStage3();
+    });
+    document.getElementById('bp-stand').addEventListener('click', () => {
+      changedMind = false;
+      renderStage3();
+    });
+  }
+
+  /* ── Stage 3: The Debrief ── */
+  function renderStage3() {
+    const reactionNote = changedMind
+      ? `You changed your position after learning the source. That shift is completely natural — and it's exactly the reflex this exercise is designed to surface. Your evaluation of the <em>same words</em> changed once a name was attached. That's source bias at work.`
+      : `You stood by your original answer — even after learning the source. That's consistency, and it suggests the source attribution didn't override your evaluation of the content. That said, consider: did the reveal make you <em>feel</em> differently about it, even if you didn't change your vote?`;
+
+    app.innerHTML = `
+      <div class="blind-protocol__stage active">
+        <div class="blind-protocol__reveal">
+          <div class="blind-protocol__reveal-label">⚠ Exercise Debrief</div>
+          <p style="font-size: var(--text-base); color: var(--amber); font-style: italic; margin-bottom: var(--space-6);">
+            This was not real legislation. No group actually proposed it — the policy was written specifically for this exercise. The purpose was to see the Blind Protocol in action: <strong>did the source influence your thinking?</strong>
+          </p>
+          <p style="font-size: var(--text-base); color: var(--text-secondary); margin-bottom: var(--space-6);">
+            ${reactionNote}
           </p>
         </div>
 
@@ -86,6 +122,7 @@ function initBlindProtocol() {
 
     document.getElementById('bp-reset').addEventListener('click', () => {
       userVote = null;
+      changedMind = null;
       renderStage1();
     });
   }

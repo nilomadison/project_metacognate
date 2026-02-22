@@ -39,7 +39,7 @@ function initTypingEffect() {
     const el = document.getElementById('hero-typed');
     if (!el) return;
 
-    const text = 'INITIATE WAKE-UP PROTOCOL';
+    const text = 'YOU MIGHT BE A METACOGNATE';
     let i = 0;
 
     function type() {
@@ -125,11 +125,11 @@ function initAutopilotEasterEgg() {
     if (!btn) return;
 
     const messages = [
-        'Autopilot engaged. Compliance optimized.',
-        'Critical thinking module disabled.',
-        'You won\'t notice the triggers now.',
-        'The Architects appreciate your cooperation.',
-        '…just kidding. You\'re still here.'
+        'Ah. Blissful ignorance mode: engaged.',
+        'Critical thinking module politely excusing itself.',
+        'You won\'t notice that ad targeting you right now.',
+        '*The UX team sends their thanks.*',
+        '…just kidding. You\'re still here. You noticed.'
     ];
 
     let clickCount = 0;
@@ -143,7 +143,7 @@ function initAutopilotEasterEgg() {
 
             if (clickCount === messages.length) {
                 setTimeout(() => {
-                    btn.textContent = 'Remain on Autopilot';
+                    btn.textContent = 'Nah, I\'m Normal';
                     clickCount = 0;
                     // Then scroll to content
                     document.getElementById('what-is-this').scrollIntoView({ behavior: 'smooth' });

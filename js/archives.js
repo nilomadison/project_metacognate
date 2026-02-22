@@ -16,14 +16,14 @@ const ARCHIVE_DATA = [
     ],
     habit: 'When something "feels true," ask: do I actually have evidence, or have I just heard this many times? Familiarity is not proof.',
     relatedIds: ['framing-effect', 'availability-heuristic', 'social-proof'],
-    pioneer: 'In 1977, a team of resistance researchers — Hasher, Goldstein, and Toppino — ran a deceptively simple experiment that blew a hole in the Architects\' playbook. They showed that mere repetition, completely independent of evidence, caused people to rate statements as more truthful. It was the first hard proof that the Architects didn\'t need to be right — they just needed to be relentless.'
+    pioneer: 'In 1977, Hasher, Goldstein, and Toppino — three early Metacognates in lab coats — proved something your uncle at Thanksgiving already suspected: say something enough times and people start believing it. They showed that repetition alone, completely independent of evidence, caused people to rate statements as more truthful. Which explains a lot about cable news, now that you think about it.'
   },
   {
     id: 'framing-effect',
     name: 'Framing Effect',
     tags: ['cognitive-bias', 'active-exploit'],
     explanation: 'The same information, presented differently, leads to different decisions. A "95% survival rate" feels reassuring; a "5% mortality rate" feels alarming — though they\'re identical. Framing doesn\'t change the facts. It changes which part of your brain processes them.',
-    mechanism: 'Frames activate different mental associations and emotional responses. Positive frames engage approach-oriented thinking; negative frames engage threat-avoidance systems. By choosing the frame, the Architects choose which cognitive pathway you use — before you\'ve even begun to think critically.',
+    mechanism: 'Frames activate different mental associations and emotional responses. Positive frames engage approach-oriented thinking; negative frames engage threat-avoidance systems. By choosing the frame, a skilled persuader chooses which cognitive pathway you use — before you\'ve even begun to think critically.',
     examples: [
       'News headlines that say "unemployment falls to 4%" vs. "96% of workers employed" — same data, different emotional impact.',
       'Food labels reading "90% fat-free" instead of "10% fat."',
@@ -31,7 +31,7 @@ const ARCHIVE_DATA = [
     ],
     habit: 'Reframe every claim in its opposite terms. If the argument only works in one frame, the frame is doing the persuading — not the evidence.',
     relatedIds: ['illusory-truth', 'false-dichotomy', 'straw-man'],
-    pioneer: 'Daniel Kahneman and Amos Tversky weren\'t just academics — they were cartographers mapping invisible architecture. Their Prospect Theory work (1979) proved that the way information is packaged fundamentally rewires how humans choose. The Architects had known this intuitively for centuries. Kahneman and Tversky handed the resistance the blueprints.'
+    pioneer: 'Daniel Kahneman and Amos Tversky weren\'t just academics — they were the first people to draw a map of your brain\'s blind spots and publish it for everyone to see. Their Prospect Theory work (1979) proved that the way information is packaged fundamentally rewires how humans choose. It\'s the reason "90% fat-free" and "10% fat" feel like different products. Metacognates everywhere owe them a debt — and also an apology for ruining grocery shopping.'
   },
   {
     id: 'availability-heuristic',
@@ -46,7 +46,7 @@ const ARCHIVE_DATA = [
     ],
     habit: 'When you feel certain something is common or dangerous, ask: am I thinking of data, or am I thinking of a story? Check the base rates.',
     relatedIds: ['illusory-truth', 'social-proof', 'scarcity-urgency'],
-    pioneer: 'Tversky and Kahneman struck again in 1973, this time exposing one of the Architects\' most elegant exploits. They proved that humans systematically confuse "easy to recall" with "likely to occur." The implication was devastating: whoever controls the stories you remember controls your perception of reality itself.'
+    pioneer: 'Tversky and Kahneman struck again in 1973, this time naming one of the sneakiest tricks your brain plays on itself. They proved that humans systematically confuse "easy to recall" with "likely to occur." The implication is wild: whoever controls the stories you remember controls your perception of how the world works. Which is why you think shark attacks are common and vending machine deaths are rare. (They\'re actually pretty close.)'
   },
   {
     id: 'authority-bias',
@@ -61,7 +61,7 @@ const ARCHIVE_DATA = [
     ],
     habit: 'Separate the claim from the claimant. Ask: would this argument convince me if a stranger said it? Does this person have domain-specific expertise, or just general authority signals?',
     relatedIds: ['social-proof', 'ad-hominem', 'foot-in-door'],
-    pioneer: 'Stanley Milgram\'s 1963 experiments remain one of the most unsettling field reports in the resistance archives. He didn\'t just document authority bias — he demonstrated that ordinary, moral people would override their own conscience when instructed by a figure in a lab coat. The Architects didn\'t need loyal soldiers. They just needed the right uniform.'
+    pioneer: 'Stanley Milgram\'s 1963 experiments remain some of the most unsettling research ever conducted. He demonstrated that ordinary, moral people would override their own conscience when instructed by a figure in a lab coat. The lesson for Metacognates: you don\'t need a conspiracy to get compliance. You just need the right uniform and a clipboard. (This is also why your doctor can convince you to do things your spouse cannot.)'
   },
   {
     id: 'social-proof',
@@ -76,7 +76,7 @@ const ARCHIVE_DATA = [
     ],
     habit: 'Ask: would I make this choice if I were the only one making it? Is the crowd informed, or just large?',
     relatedIds: ['authority-bias', 'illusory-truth', 'scarcity-urgency'],
-    pioneer: 'Solomon Asch\'s 1951 conformity experiments were a direct confrontation with the Architects\' consensus machinery. He put a single person in a room with confederates who gave obviously wrong answers — and watched as subjects overrode their own eyesight to match the group. Asch proved that you don\'t need to convince someone they\'re wrong. You just need to make them feel alone in being right.'
+    pioneer: 'Solomon Asch\'s 1951 conformity experiments were genuinely wild. He put a single person in a room with actors who gave obviously wrong answers about the length of lines on a card — and watched as subjects overrode their own eyesight to match the group. The takeaway for Metacognates: you don\'t need to convince someone they\'re wrong. You just need to make them feel alone in being right. Think about that next time you\'re scrolling through comment sections.'
   },
   {
     id: 'scarcity-urgency',
@@ -91,7 +91,7 @@ const ARCHIVE_DATA = [
     ],
     habit: 'When you feel urgency to act, ask: would I still want this if it were available forever? The time pressure is almost always artificial.',
     relatedIds: ['foot-in-door', 'social-proof', 'availability-heuristic'],
-    pioneer: 'Robert Cialdini went undercover. He infiltrated sales operations, compliance professionals, and fundraising outfits to reverse-engineer the Architects\' methods from the inside. His 1984 book "Influence" identified scarcity as one of six core persuasion principles — essentially publishing the Architects\' operational playbook for anyone willing to read it.'
+    pioneer: 'Robert Cialdini went full undercover journalist. He infiltrated car dealerships, sales floors, fundraising outfits, and telemarketing operations to reverse-engineer persuasion from the inside. His 1984 book "Influence" identified scarcity as one of six core persuasion principles — essentially publishing the playbook that every marketer uses. If you\'ve ever panic-bought something because the timer said 02:47:31, you\'ve met his research firsthand.'
   },
   {
     id: 'foot-in-door',
@@ -106,7 +106,7 @@ const ARCHIVE_DATA = [
     ],
     habit: 'When you notice a request escalating, pause and evaluate the current ask independently. Ask: would I agree to this if it were the first thing asked of me?',
     relatedIds: ['scarcity-urgency', 'authority-bias', 'learned-helplessness'],
-    pioneer: 'Freedman and Fraser ran their landmark experiment in 1966, proving what the Architects had practiced for generations: get someone to say yes to something trivial, and you\'ve already begun rewriting their identity. The small "yes" isn\'t the goal — it\'s the installation vector for the larger compliance that follows.'
+    pioneer: 'Freedman and Fraser ran their landmark experiment in 1966, proving what every subscription service already knew: get someone to say yes to something trivial, and you\'ve already started rewriting their self-image. The small "yes" isn\'t the goal — it\'s the setup for the larger compliance that follows. This is why free trials exist. Nobody has ever given you anything for free out of pure generosity. (Sorry.)'
   },
   {
     id: 'learned-helplessness',
@@ -121,7 +121,7 @@ const ARCHIVE_DATA = [
     ],
     habit: 'When you feel "it\'s not worth the effort to change this," recognize that feeling as a design outcome — not a personal failing. The friction is intentional.',
     relatedIds: ['foot-in-door', 'scarcity-urgency', 'false-dichotomy'],
-    pioneer: 'Martin Seligman and Steven Maier\'s 1967 experiments uncovered something the Architects had been weaponizing quietly for decades. They showed that organisms subjected to inescapable negative conditions eventually stop trying to escape — even when the door opens. The modern application is chilling: design the exit to be painful enough, and most people will stay in the cage voluntarily.'
+    pioneer: 'Martin Seligman and Steven Maier\'s 1967 experiments uncovered something that every cable company cancellation department already uses. They showed that organisms subjected to inescapable negative conditions eventually stop trying to escape — even when the door opens. The modern application is everywhere: design the exit to be painful enough, and most people will stay in the cage voluntarily. If you\'ve ever given up trying to unsubscribe from something, you\'ve experienced this firsthand.'
   },
   {
     id: 'straw-man',
@@ -136,7 +136,7 @@ const ARCHIVE_DATA = [
     ],
     habit: 'Before accepting a rebuttal, verify: is this person responding to what was actually said, or to their version of it? Steelman the original argument first.',
     relatedIds: ['ad-hominem', 'false-dichotomy', 'motte-bailey'],
-    pioneer: 'This exploit has been in the Architects\' arsenal since antiquity. Aristotle documented it in "Sophistical Refutations" — a text that reads, in retrospect, like one of the earliest field manuals for identifying rhetorical manipulation. The tactic has survived millennia because it works on audiences of every era: defeat the argument they didn\'t make, and the crowd cheers anyway.'
+    pioneer: 'This exploit has been in the persuasion toolkit since antiquity. Aristotle documented it in "Sophistical Refutations" — a text that reads, in retrospect, like one of the earliest field guides for spotting rhetorical nonsense. The tactic has survived millennia because it works on audiences of every era: defeat the argument they didn\'t make, and the crowd cheers anyway. Every Metacognate has sat through a debate muttering "that\'s not what they said" at their TV.'
   },
   {
     id: 'false-dichotomy',
@@ -151,7 +151,7 @@ const ARCHIVE_DATA = [
     ],
     habit: 'When presented with only two options, always ask: what\'s option C? What would a compromise position look like? The binary is almost never real.',
     relatedIds: ['straw-man', 'framing-effect', 'motte-bailey'],
-    pioneer: 'Formally classified in classical logic, the false dichotomy is one of the Architects\' most reliable tools precisely because of its simplicity. Two options is all the mind wants to handle under pressure. The resistance counter-move is equally simple: always ask what\'s missing from the menu.'
+    pioneer: 'Formally classified in classical logic, the false dichotomy is one of the most reliable persuasion tools precisely because of its simplicity. Two options is all the mind wants to handle under pressure. The Metacognate counter-move is equally simple: always ask what\'s missing from the menu. It\'s embarrassing how often the answer is "a perfectly reasonable middle ground that nobody mentioned."'
   },
   {
     id: 'motte-bailey',
@@ -166,14 +166,14 @@ const ARCHIVE_DATA = [
     ],
     habit: 'Pin down the actual claim. Ask: "Are you defending the strong version or the weak version? Because those are different arguments." Hold them to the bailey.',
     relatedIds: ['straw-man', 'false-dichotomy', 'ad-hominem'],
-    pioneer: 'Philosopher Nicholas Shackel gave this exploit a name in 2005, borrowing from medieval castle architecture — but the resistance had been tracking the pattern long before it had a label. The motte-and-bailey is the rhetorical equivalent of a shape-shifter: the claim changes form the moment you try to pin it down, making it maddeningly difficult to challenge in real time.'
+    pioneer: 'Philosopher Nicholas Shackel gave this exploit a name in 2005, borrowing from medieval castle architecture — but Metacognates had been tracking the pattern long before it had a label. The motte-and-bailey is the rhetorical equivalent of a shape-shifter: the claim changes form the moment you try to pin it down, making it maddeningly difficult to challenge in real time. It\'s the favorite move of anyone who has ever said "I was just asking questions."'
   },
   {
     id: 'ad-hominem',
     name: 'Ad Hominem',
     tags: ['rhetorical-tactic'],
     explanation: 'Attacking the person making the argument instead of the argument itself. "You only think that because you\'re a [label]." If the attack on the speaker substitutes for addressing their actual evidence or reasoning, it\'s ad hominem.',
-    mechanism: 'Ad hominem exploits a cognitive shortcut: if the source seems unreliable, we discount the information without evaluating it. This is sometimes valid (credibility matters), but becomes a fallacy when personal attacks replace substantive engagement. It\'s one of the Architects\' most versatile tools because it works on audiences of all intelligence levels.',
+    mechanism: 'Ad hominem exploits a cognitive shortcut: if the source seems unreliable, we discount the information without evaluating it. This is sometimes valid (credibility matters), but becomes a fallacy when personal attacks replace substantive engagement. It\'s one of the most versatile rhetorical tools because it works on audiences of all intelligence levels.',
     examples: [
       'Dismissing a scientist\'s findings by pointing out their political donations.',
       '"Of course Big Pharma\'s study shows their drug works" — without actually examining the study methodology.',
@@ -181,7 +181,7 @@ const ARCHIVE_DATA = [
     ],
     habit: 'Separate the claim from the claimant. Evaluate the evidence as if it arrived anonymously. If the argument is bad, you should be able to explain why without mentioning who made it.',
     relatedIds: ['straw-man', 'authority-bias', 'motte-bailey'],
-    pioneer: 'Classified since Aristotle and deployed continuously ever since, ad hominem remains the Architects\' go-to when the evidence isn\'t on their side. Why dismantle an argument when you can dismantle the person? The Blind Protocol training module on this site is itself a direct counter-weapon — it forces you to evaluate ideas stripped of identity, neutralizing the ad hominem impulse at its root.'
+    pioneer: 'Classified since Aristotle and deployed continuously ever since, ad hominem remains the go-to move when the evidence isn\'t on your side. Why dismantle an argument when you can dismantle the person? The Blind Protocol training module on this site is itself a direct counter-tool — it forces you to evaluate ideas stripped of identity, neutralizing the ad hominem impulse at its root. Try it at your next family dinner. (Results may vary.)'
   }
 ];
 
@@ -292,7 +292,7 @@ function openArchiveModal(id) {
     </div>
 
     <div class="modal__section">
-      <h3 class="modal__section-heading">Metacognate Origins</h3>
+      <h3 class="modal__section-heading">Origin Story</h3>
       <p>${archive.pioneer}</p>
     </div>
 
