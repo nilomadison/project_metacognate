@@ -414,6 +414,10 @@
     margin-bottom: 0;
 }
 
+.field-guide-item__link {
+    margin-top: var(--space-2);
+}
+
 /* --- Choice buttons (simulations) --- */
 .choice-grid {
     display: flex;

@@ -266,3 +266,28 @@ img {
         font-size: var(--text-3xl);
     }
 }
+
+/* --- Reduced motion --- */
+/* Opacity-only fades are left alone; movement and looping animations stop. */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .hero__status-dot,
+    .hero__cursor,
+    .mock-element.neutral-click {
+        animation: none;
+    }
+
+    .fade-in {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .modal {
+        transform: none;
+        transition: none;
+    }
+}

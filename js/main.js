@@ -4,10 +4,10 @@
 
 document.addEventListener('DOMContentLoaded', () => {
     initIntroOverlay();
-    initTypingEffect();
     initNav();
     initScrollAnimations();
     initAutopilotEasterEgg();
+    initDossierLinks();
     initArchives();
     initExploitSim();
     initDebateSim();
@@ -18,12 +18,23 @@ document.addEventListener('DOMContentLoaded', () => {
 function initIntroOverlay() {
     const overlay = document.getElementById('intro-overlay');
     const enterBtn = document.getElementById('intro-enter');
-    if (!overlay || !enterBtn) return;
+
+    // No overlay to wait for — run the hero animation right away
+    if (!overlay || !enterBtn || !overlay.classList.contains('active')) {
+        startTypingEffect();
+        return;
+    }
 
     // Lock scroll while overlay is active
     document.body.classList.add('intro-locked');
+    enterBtn.focus();
 
-    enterBtn.addEventListener('click', () => {
+    let dismissed = false;
+
+    function dismiss() {
+        if (dismissed) return;
+        dismissed = true;
+
         overlay.classList.remove('active');
         document.body.classList.remove('intro-locked');
 
@@ -31,27 +42,50 @@ function initIntroOverlay() {
         overlay.addEventListener('transitionend', () => {
             overlay.remove();
         }, { once: true });
-    });
-}
 
-// ---- Hero Typing Effect ----
-function initTypingEffect() {
-    const el = document.getElementById('hero-typed');
-    if (!el) return;
+        document.removeEventListener('keydown', onKeydown);
 
-    const text = 'YOU MIGHT BE A METACOGNATE';
-    let i = 0;
+        // Start the headline typing only once the user can actually see it
+        startTypingEffect();
+    }
 
-    function type() {
-        if (i <= text.length) {
-            el.textContent = text.substring(0, i);
-            i++;
-            setTimeout(type, 55);
+    function onKeydown(e) {
+        if (e.key === 'Escape') {
+            dismiss();
+        } else if (e.key === 'Tab') {
+            // The overlay has a single focusable element — keep focus on it
+            e.preventDefault();
+            enterBtn.focus();
         }
     }
 
+    enterBtn.addEventListener('click', dismiss);
+    document.addEventListener('keydown', onKeydown);
+}
+
+// ---- Hero Typing Effect ----
+function startTypingEffect() {
+    const el = document.getElementById('hero-typed');
+    if (!el || el.dataset.typed) return;
+    el.dataset.typed = 'true';
+
+    const text = 'YOU MIGHT BE A METACOGNATE';
+
+    if (window.REDUCED_MOTION) {
+        el.textContent = text;
+        return;
+    }
+
+    let i = 0;
+
+    function type() {
+        el.textContent = text.substring(0, i);
+        i++;
+        if (i <= text.length) setTimeout(type, 55);
+    }
+
     // Small delay before starting
-    setTimeout(type, 600);
+    setTimeout(type, 400);
 }
 
 // ---- Navigation ----
@@ -81,6 +115,13 @@ function initNav() {
     const sections = document.querySelectorAll('section[id]');
     const navLinks = document.querySelectorAll('.site-nav__link');
 
+    // Sections without their own nav entry highlight another section's link
+    // (all three training modules share the "Training" item)
+    const NAV_ALIAS = {
+        'sim-debate': 'sim-exploit',
+        'blind-protocol': 'sim-exploit'
+    };
+
     const observerOptions = {
         rootMargin: '-20% 0px -75% 0px',
         threshold: 0
@@ -90,8 +131,11 @@ function initNav() {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
                 const id = entry.target.getAttribute('id');
+                const targetId = NAV_ALIAS[id] || id;
+                const hasMatch = Array.from(navLinks)
+                    .some(link => link.getAttribute('href') === `#${targetId}`);
                 navLinks.forEach(link => {
-                    link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+                    link.classList.toggle('active', hasMatch && link.getAttribute('href') === `#${targetId}`);
                 });
             }
         });
@@ -117,6 +161,15 @@ function initScrollAnimations() {
     });
 
     elements.forEach(el => observer.observe(el));
+}
+
+// ---- Dossier deep-links (field guide chips + sim reveals) ----
+function initDossierLinks() {
+    document.addEventListener('click', e => {
+        const link = e.target.closest('[data-archive]');
+        if (!link) return;
+        openArchiveModal(link.dataset.archive);
+    });
 }
 
 // ---- "Remain on Autopilot" Easter Egg ----
@@ -145,8 +198,10 @@ function initAutopilotEasterEgg() {
                 setTimeout(() => {
                     btn.textContent = 'Nah, I\'m Normal';
                     clickCount = 0;
-                    // Then scroll to content
-                    document.getElementById('what-is-this').scrollIntoView({ behavior: 'smooth' });
+                    // "You noticed" → land on the section that explains what that means
+                    document.getElementById('the-awakening').scrollIntoView({
+                        behavior: window.REDUCED_MOTION ? 'auto' : 'smooth'
+                    });
                 }, 2000);
             }
         }

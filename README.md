@@ -1,42 +1,46 @@
 # METACOGNATE
 
-**Cognitive Literacy Microsite — Phase 1 MVP**
+**Cognitive literacy microsite — learn to see the strings.**
 
-An interactive educational experience designed to teach users to recognize common manipulation tactics used in marketing, media, rhetoric, UX design, and political discourse.
+🔗 **Live site:** [metacognate.houseofklaus.net](https://metacognate.houseofklaus.net)
+
+![METACOGNATE social preview](assets/og-image.png)
+
+An interactive educational experience that teaches visitors to recognize common manipulation tactics used in marketing, media, rhetoric, UX design, and political discourse. It's wrapped in a tongue-in-cheek "superpower discovery" narrative — the framing is a bit, but every bias and tactic documented is grounded in peer-reviewed research, with sources linked throughout.
 
 ## Quick Start
 
-No build tools, no dependencies. Just open the file:
+No build tools, no dependencies, no framework. Serve the folder (or just open the file):
 
 ```
 # Option A: Open directly
 open index.html
 
-# Option B: Serve locally (recommended for full functionality)
-npx -y serve .
+# Option B: Serve locally
+python3 -m http.server 8000     # or: npx -y serve .
 ```
-
-Then visit `http://localhost:3000` (or whatever port is assigned).
 
 ## What's Inside
 
 | Section | Description |
 |---|---|
-| **Hero** | Terminal-style intro with typing animation |
-| **What Is This?** | Metacognition + inoculation explainer |
-| **The Archives** | 12 dossier cards covering cognitive biases & rhetorical tactics |
-| **Spot the Exploit** | Interactive simulation — find manipulation on a mock product page |
-| **Debate Decoder** | Interactive simulation — identify rhetorical fallacies |
-| **The Blind Protocol** | Identity-blind policy evaluation exercise |
-| **Field Guide** | 6 portable cognitive habits |
-| **Sources** | Academic references & further reading |
+| **Hero** | Terminal-style intro with typing animation (deferred until the disclaimer overlay is dismissed) |
+| **The Awakening** | The narrative hook — meet The Architects and The Metacognates |
+| **What Is This?** | Metacognition + inoculation-theory explainer |
+| **The Archives** | 12 filterable dossiers on cognitive biases & rhetorical tactics, cross-linked in a modal |
+| **Spot the Exploit** | Find the 5 manipulation tactics on a mock product page — false alarms go on your record |
+| **Debate Decoder** | Identify the rhetorical fallacy in 5 statements, with "why your pick was wrong" feedback |
+| **The Blind Protocol** | Vote on an unattributed policy, then see who "proposed" it — attribution is randomized per session and flips on replay |
+| **Field Guide** | The six portable habits, condensed, with deep links back to the dossiers |
+| **Sources** | The receipts — the research behind every entry, linked |
 
-## Architecture
+## Implementation Notes
 
-- Pure HTML / CSS / vanilla JS — no framework, no build step
-- Static deployable (GitHub Pages, Netlify, Vercel, S3, etc.)
+- Pure HTML / CSS / vanilla JS — no framework, no build step, zero dependencies
+- Statically deployable anywhere (GitHub Pages, Netlify, Vercel, S3, etc.)
+- `IntersectionObserver`-driven scroll-spy nav and fade-in animations
+- Accessible: full keyboard support, modal focus traps with focus return, `aria-live` announcements for interactive feedback, `prefers-reduced-motion` respected throughout
 - Responsive design with mobile breakpoints
-- Accessible contrast and keyboard navigation
 
 ## Project Structure
 

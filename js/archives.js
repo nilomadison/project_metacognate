@@ -2,6 +2,9 @@
    METACOGNATE — Archives Data & Rendering
    ============================================ */
 
+// Shared motion-preference flag (this file loads first, so every module can read it)
+window.REDUCED_MOTION = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
 const ARCHIVE_DATA = [
   {
     id: 'illusory-truth',
@@ -14,9 +17,9 @@ const ARCHIVE_DATA = [
       'Brand taglines that feel like facts: "the ultimate driving machine," "breakfast is the most important meal of the day."',
       'Misinformation that persists in memory even after debunking, because the original claim was seen more often than the correction.'
     ],
-    habit: 'When something "feels true," ask: do I actually have evidence, or have I just heard this many times? Familiarity is not proof.',
+    habit: 'Familiarity is not evidence — it\'s just mileage. When a claim "feels true," check whether you\'ve ever seen it demonstrated, or just seen it repeated.',
     relatedIds: ['framing-effect', 'availability-heuristic', 'social-proof'],
-    pioneer: 'In 1977, Hasher, Goldstein, and Toppino — three early Metacognates in lab coats — proved something your uncle at Thanksgiving already suspected: say something enough times and people start believing it. They showed that repetition alone, completely independent of evidence, caused people to rate statements as more truthful. Which explains a lot about cable news, now that you think about it.'
+    pioneer: 'In 1977, Hasher, Goldstein, and Toppino ran the experiment advertisers were already betting on: show people the same statements enough times, and the statements start rating as true. Repetition alone — zero new evidence — moved the needle. Which explains a lot about cable news, now that you think about it.'
   },
   {
     id: 'framing-effect',
@@ -44,8 +47,8 @@ const ARCHIVE_DATA = [
       'Believing crime is rising because the news covers violent incidents constantly, even when crime rates are declining.',
       'Overestimating the risk of rare diseases after a friend\'s diagnosis or a viral social media post.'
     ],
-    habit: 'When you feel certain something is common or dangerous, ask: am I thinking of data, or am I thinking of a story? Check the base rates.',
-    relatedIds: ['illusory-truth', 'social-proof', 'scarcity-urgency'],
+    habit: 'Vivid stories are not statistics. Before deciding something is common or dangerous, go find the boring number — the base rate — and let it outvote the anecdote.',
+    relatedIds: ['illusory-truth', 'social-proof'],
     pioneer: 'Tversky and Kahneman struck again in 1973, this time naming one of the sneakiest tricks your brain plays on itself. They proved that humans systematically confuse "easy to recall" with "likely to occur." The implication is wild: whoever controls the stories you remember controls your perception of how the world works. Which is why you think shark attacks are common and vending machine deaths are rare. (They\'re actually pretty close.)'
   },
   {
@@ -59,9 +62,9 @@ const ARCHIVE_DATA = [
       '"9 out of 10 dentists recommend" — a statistical frame designed to invoke anonymous professional authority.',
       'Political commentators treated as policy experts because they speak with institutional confidence.'
     ],
-    habit: 'Separate the claim from the claimant. Ask: would this argument convince me if a stranger said it? Does this person have domain-specific expertise, or just general authority signals?',
+    habit: 'Match the credential to the claim. A cardiologist on heart disease is an expert; a cardiologist on cryptocurrency is a person with opinions. Expertise doesn\'t transfer — only the confidence does.',
     relatedIds: ['social-proof', 'ad-hominem', 'foot-in-door'],
-    pioneer: 'Stanley Milgram\'s 1963 experiments remain some of the most unsettling research ever conducted. He demonstrated that ordinary, moral people would override their own conscience when instructed by a figure in a lab coat. The lesson for Metacognates: you don\'t need a conspiracy to get compliance. You just need the right uniform and a clipboard. (This is also why your doctor can convince you to do things your spouse cannot.)'
+    pioneer: 'Stanley Milgram\'s 1963 experiments remain some of the most unsettling research ever conducted. He demonstrated that ordinary, moral people would override their own conscience when instructed by a figure in a lab coat. You don\'t need a conspiracy to get compliance — you just need the right uniform and a clipboard. Your doctor, incidentally, has both.'
   },
   {
     id: 'social-proof',
@@ -74,9 +77,9 @@ const ARCHIVE_DATA = [
       'Laugh tracks in sitcoms literally telling you when to find something funny.',
       'Astroturfing campaigns that manufacture grassroots support, making a fringe position look mainstream.'
     ],
-    habit: 'Ask: would I make this choice if I were the only one making it? Is the crowd informed, or just large?',
+    habit: 'A big number tells you what people are doing, never why. Treat "everyone\'s doing it" as a fact about marketing reach, not a fact about the product.',
     relatedIds: ['authority-bias', 'illusory-truth', 'scarcity-urgency'],
-    pioneer: 'Solomon Asch\'s 1951 conformity experiments were genuinely wild. He put a single person in a room with actors who gave obviously wrong answers about the length of lines on a card — and watched as subjects overrode their own eyesight to match the group. The takeaway for Metacognates: you don\'t need to convince someone they\'re wrong. You just need to make them feel alone in being right. Think about that next time you\'re scrolling through comment sections.'
+    pioneer: 'Solomon Asch\'s 1951 conformity experiments put one real subject in a room full of actors giving obviously wrong answers about the length of a line — and watched people override their own eyesight to match the group. Nobody had to convince them they were wrong. Feeling alone in being right was enough. Think about that next time you\'re scrolling through comment sections.'
   },
   {
     id: 'scarcity-urgency',
@@ -90,7 +93,7 @@ const ARCHIVE_DATA = [
       '"Act now before this opportunity disappears" in sales calls, political fundraising, and influencer marketing.'
     ],
     habit: 'When you feel urgency to act, ask: would I still want this if it were available forever? The time pressure is almost always artificial.',
-    relatedIds: ['foot-in-door', 'social-proof', 'availability-heuristic'],
+    relatedIds: ['foot-in-door', 'social-proof', 'availability-heuristic', 'framing-effect'],
     pioneer: 'Robert Cialdini went full undercover journalist. He infiltrated car dealerships, sales floors, fundraising outfits, and telemarketing operations to reverse-engineer persuasion from the inside. His 1984 book "Influence" identified scarcity as one of six core persuasion principles — essentially publishing the playbook that every marketer uses. If you\'ve ever panic-bought something because the timer said 02:47:31, you\'ve met his research firsthand.'
   },
   {
@@ -104,7 +107,7 @@ const ARCHIVE_DATA = [
       'Petition signing → donation request → volunteer recruitment. NGOs and campaigns use escalating commitment deliberately.',
       'Cookie consent banners that first ask you to "accept necessary cookies," then expand to full tracking.'
     ],
-    habit: 'When you notice a request escalating, pause and evaluate the current ask independently. Ask: would I agree to this if it were the first thing asked of me?',
+    habit: 'Treat every escalating request as request number one. Your earlier yes was a fact, not a promise — you\'re allowed to renegotiate from zero.',
     relatedIds: ['scarcity-urgency', 'authority-bias', 'learned-helplessness'],
     pioneer: 'Freedman and Fraser ran their landmark experiment in 1966, proving what every subscription service already knew: get someone to say yes to something trivial, and you\'ve already started rewriting their self-image. The small "yes" isn\'t the goal — it\'s the setup for the larger compliance that follows. This is why free trials exist. Nobody has ever given you anything for free out of pure generosity. (Sorry.)'
   },
@@ -120,8 +123,8 @@ const ARCHIVE_DATA = [
       '"Unsubscribe" email links that open a preference center with 47 toggle switches instead of a single opt-out.'
     ],
     habit: 'When you feel "it\'s not worth the effort to change this," recognize that feeling as a design outcome — not a personal failing. The friction is intentional.',
-    relatedIds: ['foot-in-door', 'scarcity-urgency', 'false-dichotomy'],
-    pioneer: 'Martin Seligman and Steven Maier\'s 1967 experiments uncovered something that every cable company cancellation department already uses. They showed that organisms subjected to inescapable negative conditions eventually stop trying to escape — even when the door opens. The modern application is everywhere: design the exit to be painful enough, and most people will stay in the cage voluntarily. If you\'ve ever given up trying to unsubscribe from something, you\'ve experienced this firsthand.'
+    relatedIds: ['foot-in-door', 'scarcity-urgency'],
+    pioneer: 'Martin Seligman and Steven Maier\'s 1967 experiments uncovered something that every cable company cancellation department already uses. They showed that organisms subjected to inescapable negative conditions eventually stop trying to escape — even when the door opens. The modern application is everywhere: design the exit to be painful enough, and most people will stay in the cage voluntarily. Somewhere, a cancellation phone tree is playing hold music and counting on exactly that.'
   },
   {
     id: 'straw-man',
@@ -149,9 +152,9 @@ const ARCHIVE_DATA = [
       '"If you\'re not part of the solution, you\'re part of the problem."',
       'Tech platforms framing privacy settings as "personalized experience" vs. "limited functionality" — hiding the option for privacy without penalty.'
     ],
-    habit: 'When presented with only two options, always ask: what\'s option C? What would a compromise position look like? The binary is almost never real.',
+    habit: 'Two options means someone trimmed the menu. Look for what got cut — the compromise, the "neither," the "not yet." The missing option is usually the reasonable one.',
     relatedIds: ['straw-man', 'framing-effect', 'motte-bailey'],
-    pioneer: 'Formally classified in classical logic, the false dichotomy is one of the most reliable persuasion tools precisely because of its simplicity. Two options is all the mind wants to handle under pressure. The Metacognate counter-move is equally simple: always ask what\'s missing from the menu. It\'s embarrassing how often the answer is "a perfectly reasonable middle ground that nobody mentioned."'
+    pioneer: 'Formally classified in classical logic, the false dichotomy is one of the most reliable persuasion tools precisely because of its simplicity. Two options is all the mind wants to handle under pressure. The counter-move is equally simple: always ask what\'s missing from the menu. It\'s embarrassing how often the answer is "a perfectly reasonable middle ground that nobody mentioned."'
   },
   {
     id: 'motte-bailey',
@@ -166,7 +169,7 @@ const ARCHIVE_DATA = [
     ],
     habit: 'Pin down the actual claim. Ask: "Are you defending the strong version or the weak version? Because those are different arguments." Hold them to the bailey.',
     relatedIds: ['straw-man', 'false-dichotomy', 'ad-hominem'],
-    pioneer: 'Philosopher Nicholas Shackel gave this exploit a name in 2005, borrowing from medieval castle architecture — but Metacognates had been tracking the pattern long before it had a label. The motte-and-bailey is the rhetorical equivalent of a shape-shifter: the claim changes form the moment you try to pin it down, making it maddeningly difficult to challenge in real time. It\'s the favorite move of anyone who has ever said "I was just asking questions."'
+    pioneer: 'Philosopher Nicholas Shackel gave this exploit a name in 2005, borrowing from medieval castle architecture — though the pattern itself is as old as arguing. The motte-and-bailey is the rhetorical equivalent of a shape-shifter: the claim changes form the moment you try to pin it down, making it maddeningly difficult to challenge in real time. It\'s the favorite move of anyone who has ever said "I was just asking questions."'
   },
   {
     id: 'ad-hominem',
@@ -181,7 +184,7 @@ const ARCHIVE_DATA = [
     ],
     habit: 'Separate the claim from the claimant. Evaluate the evidence as if it arrived anonymously. If the argument is bad, you should be able to explain why without mentioning who made it.',
     relatedIds: ['straw-man', 'authority-bias', 'motte-bailey'],
-    pioneer: 'Classified since Aristotle and deployed continuously ever since, ad hominem remains the go-to move when the evidence isn\'t on your side. Why dismantle an argument when you can dismantle the person? The Blind Protocol training module on this site is itself a direct counter-tool — it forces you to evaluate ideas stripped of identity, neutralizing the ad hominem impulse at its root. Try it at your next family dinner. (Results may vary.)'
+    pioneer: 'Classified since Aristotle and deployed continuously ever since, ad hominem remains the go-to move when the evidence isn\'t on your side. Why dismantle an argument when you can dismantle the person? The Blind Protocol training module on this site is a direct counter-tool — it forces you to evaluate ideas stripped of identity, neutralizing the ad hominem impulse at its root. It\'s harder than it sounds. That\'s rather the point.'
   }
 ];
 
@@ -193,6 +196,11 @@ const TAG_CONFIG = {
 };
 
 const ALL_TAGS = Object.keys(TAG_CONFIG);
+
+// Tags shown in the filter bar. 'active-exploit' is excluded: every entry
+// carrying it also carries 'cognitive-bias', so the two filters would return
+// identical sets. It survives as a card chip via TAG_CONFIG.
+const FILTERABLE_TAGS = ['cognitive-bias', 'rhetorical-tactic'];
 
 // State
 let activeFilter = 'all';
@@ -211,7 +219,7 @@ function renderFilterBar() {
   if (!container) return;
   const buttons = [
     `<button class="filter-btn active" data-filter="all">All Files</button>`,
-    ...ALL_TAGS.map(t =>
+    ...FILTERABLE_TAGS.map(t =>
       `<button class="filter-btn" data-filter="${t}">${TAG_CONFIG[t].label}</button>`
     )
   ];
@@ -235,10 +243,10 @@ function renderGrid() {
     ? ARCHIVE_DATA
     : ARCHIVE_DATA.filter(a => a.tags.includes(activeFilter));
 
-  grid.innerHTML = filtered.map((a, i) => `
+  grid.innerHTML = filtered.map(a => `
     <article class="dossier-card" data-id="${a.id}" tabindex="0" role="button" aria-label="Open dossier: ${a.name}">
       <div class="dossier-card__tags">${renderTags(a.tags)}</div>
-      <div class="dossier-card__id">FILE ${String(i + 1).padStart(3, '0')}</div>
+      <div class="dossier-card__id">FILE ${String(ARCHIVE_DATA.indexOf(a) + 1).padStart(3, '0')}</div>
       <h3 class="dossier-card__title">${a.name}</h3>
       <p class="dossier-card__excerpt">${a.explanation.substring(0, 140)}…</p>
       <div class="dossier-card__footer">
@@ -260,12 +268,20 @@ function renderGrid() {
   });
 }
 
+let lastFocusedElement = null;
+
 function openArchiveModal(id) {
   const archive = ARCHIVE_DATA.find(a => a.id === id);
   if (!archive) return;
 
   const modal = document.getElementById('archive-modal');
   const content = document.getElementById('modal-content');
+
+  // Remember the opener (only when opening from the page, not when hopping
+  // between dossiers via crosslinks) so focus can return on close
+  if (!modal.classList.contains('active')) {
+    lastFocusedElement = document.activeElement;
+  }
 
   const idx = ARCHIVE_DATA.indexOf(archive);
 
@@ -292,7 +308,7 @@ function openArchiveModal(id) {
     </div>
 
     <div class="modal__section">
-      <h3 class="modal__section-heading">Origin Story</h3>
+      <h3 class="modal__section-heading">Who Figured This Out</h3>
       <p>${archive.pioneer}</p>
     </div>
 
@@ -322,14 +338,20 @@ function openArchiveModal(id) {
   modal.classList.add('active');
   document.body.style.overflow = 'hidden';
 
-  // Focus trap: focus the close button
+  // Move initial focus into the modal (Tab is trapped in initArchives)
   setTimeout(() => document.getElementById('modal-close').focus(), 100);
 }
 
 function closeArchiveModal() {
   const modal = document.getElementById('archive-modal');
+  if (!modal.classList.contains('active')) return; // also guards the global Escape handler
   modal.classList.remove('active');
   document.body.style.overflow = '';
+
+  if (lastFocusedElement) {
+    lastFocusedElement.focus();
+    lastFocusedElement = null;
+  }
 }
 
 // ---- Init ----
@@ -338,11 +360,28 @@ function initArchives() {
   renderGrid();
 
   // Close modal handlers
+  const modalEl = document.getElementById('archive-modal');
   document.getElementById('modal-close').addEventListener('click', closeArchiveModal);
-  document.getElementById('archive-modal').addEventListener('click', e => {
+  modalEl.addEventListener('click', e => {
     if (e.target === e.currentTarget) closeArchiveModal();
   });
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape') closeArchiveModal();
+  });
+
+  // Trap Tab within the modal while it's open
+  modalEl.addEventListener('keydown', e => {
+    if (e.key !== 'Tab') return;
+    const focusables = modalEl.querySelectorAll('button, [href], [tabindex]:not([tabindex="-1"])');
+    if (!focusables.length) return;
+    const first = focusables[0];
+    const last = focusables[focusables.length - 1];
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault();
+      first.focus();
+    }
   });
 }

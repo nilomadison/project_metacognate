@@ -297,12 +297,12 @@ body.intro-locked {
     margin-bottom: 0;
 }
 
-/* --- The Quiet War (Lore) --- */
-.quiet-war {
+/* --- The Awakening (Lore) --- */
+.awakening {
     border-top: 1px solid var(--border);
 }
 
-.quiet-war__intro {
+.awakening__intro {
     max-width: 720px;
     margin: 0 auto var(--space-10);
     font-size: var(--text-lg);
@@ -311,15 +311,14 @@ body.intro-locked {
     text-align: center;
 }
 
-.quiet-war__intro strong {
+.awakening__intro strong {
     color: var(--text-primary);
 }
 
-.quiet-war__factions {
+.awakening__factions {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: var(--space-8);
-    margin-bottom: var(--space-10);
 }
 
 .faction-card {
@@ -375,31 +374,31 @@ body.intro-locked {
     color: var(--ice-blue-dim);
 }
 
-/* --- Breakers Card --- */
-.faction-card--breakers::before {
+/* --- Metacognates Card --- */
+.faction-card--metacognates::before {
     background: linear-gradient(90deg, var(--accent), var(--accent-dim), transparent);
     opacity: 0.8;
 }
 
-.faction-card--breakers:hover::before {
+.faction-card--metacognates:hover::before {
     height: 4px;
     opacity: 1;
 }
 
-.faction-card--breakers:hover {
+.faction-card--metacognates:hover {
     box-shadow: 0 0 30px var(--accent-glow), var(--shadow-glow);
 }
 
-.faction-card--breakers .faction-card__name {
+.faction-card--metacognates .faction-card__name {
     color: var(--accent);
 }
 
-.faction-card--breakers .faction-card__label {
+.faction-card--metacognates .faction-card__label {
     color: var(--accent-dim);
     border-bottom-color: rgba(0, 229, 199, 0.15);
 }
 
-.faction-card--breakers .faction-card__vibe {
+.faction-card--metacognates .faction-card__vibe {
     color: var(--accent-dim);
 }
 
@@ -453,46 +452,6 @@ body.intro-locked {
     font-size: var(--text-sm);
     color: var(--text-secondary);
     line-height: var(--leading-relaxed);
-    margin-bottom: 0;
-}
-
-/* --- Stakes callout --- */
-.quiet-war__stakes {
-    background: var(--bg-surface);
-    border: 1px solid var(--border);
-    border-left: 3px solid var(--accent);
-    border-radius: var(--radius-md);
-    padding: var(--space-6);
-    position: relative;
-}
-
-.quiet-war__stakes-label {
-    display: block;
-    font-family: var(--font-mono);
-    font-size: var(--text-xs);
-    text-transform: uppercase;
-    letter-spacing: 0.15em;
-    color: var(--amber);
-    margin-bottom: var(--space-4);
-    animation: pulse-text 3s ease-in-out infinite;
-}
-
-@keyframes pulse-text {
-
-    0%,
-    100% {
-        opacity: 1;
-    }
-
-    50% {
-        opacity: 0.6;
-    }
-}
-
-.quiet-war__stakes p {
-    font-size: var(--text-sm);
-    line-height: var(--leading-relaxed);
-    color: var(--text-secondary);
     margin-bottom: 0;
 }
 
@@ -607,14 +566,6 @@ body.intro-locked {
     background: var(--bg-secondary);
 }
 
-.blind-protocol__stage {
-    display: none;
-}
-
-.blind-protocol__stage.active {
-    display: block;
-}
-
 .blind-protocol__policy {
     background: var(--bg-card);
     border: 1px solid var(--border);
@@ -634,8 +585,8 @@ body.intro-locked {
 }
 
 .blind-protocol__reveal {
+    /* No extra vertical padding — the .sim-container wrapper provides it */
     text-align: center;
-    padding: var(--space-8) 0;
 }
 
 .blind-protocol__reveal-label {
@@ -774,7 +725,7 @@ body.intro-locked {
         grid-template-columns: 1fr;
     }
 
-    .quiet-war__factions {
+    .awakening__factions {
         grid-template-columns: 1fr;
     }
 
